@@ -1,5 +1,5 @@
 {
-  "note": "score = normSignals(signals) · weights  (scoring.js 와 동일 공식, 가중치만 학습)",
+  "note": "score = normSignals(signals) · weights  (same formula as scoring.js, weights learned)",
   "roc_auc": 0.766,
   "weights": {
     "pacingDelta": 0.055,

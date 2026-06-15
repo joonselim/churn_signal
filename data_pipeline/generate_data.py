@@ -1,18 +1,18 @@
 """
-generate_data.py — Churn Radar 원천(raw) 더미 데이터 생성기
+generate_data.py — Churn Radar raw dummy-data generator
 
-대시보드(Churn Radar)가 화면에 쓰는 7개 리스크 지표는 사실 "가공된" 값이다.
-실제 운영이라면 광고 플랫폼 / CRM / 지원 시스템에서 주(week) 단위 로그로
-쌓였을 데이터다. 이 스크립트는 그 원천 로그를 흉내 내 CSV로 떨군다.
+The 7 risk signals the dashboard shows are actually *engineered* values. In a real
+deployment they would be derived from week-by-week logs sitting in the ad platform /
+CRM / support system. This script fakes those raw logs and writes them out as CSV.
 
-산출물 (data/):
-  agencies.csv        에이전시 마스터 — 메타 + 이벤트 날짜 + 학습용 churn 라벨
-  weekly_metrics.csv  주 단위 원천 로그 — 16주 × 에이전시
-  product_lines.csv   품목(product) 단위 최근/직전 스냅샷 — 라이브 코호트 전용
+Outputs (data/):
+  agencies.csv        agency master — metadata + event dates + training churn label
+  weekly_metrics.csv  weekly raw logs — 16 weeks x agency
+  product_lines.csv   per-product recent/prior snapshot — live cohort only
 
-코호트(cohort):
-  train  과거에 이미 결과(이탈 여부)가 확정된 에이전시 → 모델 학습용
-  live   지금 대시보드에 떠야 하는 에이전시 → 점수 예측 대상 (라벨 없음)
+Cohorts:
+  train  agencies whose outcome (churned or not) is already known → model training
+  live   agencies that must show on the dashboard now → scored (no label)
 """
 import csv
 import math
@@ -27,10 +27,10 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
 os.makedirs(DATA, exist_ok=True)
 
-REPORT_DATE = datetime.date(2026, 6, 15)   # "오늘" — 모든 경과일 계산 기준
+REPORT_DATE = datetime.date(2026, 6, 15)   # "today" — basis for all elapsed-day math
 N_WEEKS = 16
-TRAIN_N = 400                              # 과거(라벨 보유) 코호트 크기
-LIVE_N = 24                               # 현재 대시보드 코호트 크기
+TRAIN_N = 400                              # past (labeled) cohort size
+LIVE_N = 24                               # current dashboard cohort size
 
 VERTICALS = ['CPG', 'Gaming/RMG', 'Entertainment', 'Retail', 'Finance', 'Beauty']
 REGIONS = ['US-West', 'US-East', 'US-Central']
@@ -52,16 +52,16 @@ NAME_B = ['Media', 'Digital', 'Partners', 'Labs', 'Group', 'Studios', 'Collectiv
 sigmoid = lambda x: 1 / (1 + math.exp(-x))
 
 
-# 이탈(churn) 라벨이 각 지표에 실제로 의존하도록, 지표별 잠재 가중치(beta).
-# 부호는 모두 양수 — "심각도(severity)가 높을수록 이탈 확률 ↑". 이렇게 두면
-# 학습된 로지스틱 계수의 부호가 직관과 맞게 나온다.
+# Per-signal latent weights (beta) so the churn label genuinely depends on each
+# signal. All positive — "higher severity → higher churn probability". This keeps
+# the signs of the learned logistic coefficients intuitive.
 CHURN_BETA = {"pacing": 1.3, "spend": 1.1, "camp": 1.5, "roas": 0.9,
               "opt": 0.6, "contact": 1.4, "tickets": 0.7}
 
 
 def make_agency(idx, cohort):
-    """에이전시 한 곳의 정적 메타데이터. 7개 지표 각각에 '부분적으로 독립적인'
-    심각도(_sev, 0~1)를 부여한다 — 공통 위험(base) 절반 + 독립 잡음 절반."""
+    """Static metadata for one agency. Gives each of the 7 signals a 'partially
+    independent' severity (_sev, 0..1) — half shared risk (base) + half its own noise."""
     vertical = rng.choice(VERTICALS)
     seasonal = rng.random() < 0.14
     base = rng.random() ** 1.6
@@ -86,10 +86,10 @@ def make_agency(idx, cohort):
         "last_optimization_date": (REPORT_DATE - datetime.timedelta(days=days_since_opt)).isoformat(),
         "last_contact_date": (REPORT_DATE - datetime.timedelta(days=days_since_contact)).isoformat(),
         "cohort": cohort,
-        # 학습 라벨: 지표별 심각도의 가중합으로 이탈 확률 결정. 계절 업종은
-        # "가짜 하락"이라 실제 이탈로는 덜 이어지게 살짝 깎는다.
+        # Training label: churn probability from the weighted sum of severities.
+        # Seasonal verticals are a "false dip", so we shave their latent a bit.
         "churned": _draw_churn(sev, seasonal) if cohort == "train" else "",
-        # 아래 _ 필드는 주 단위 로그 생성에만 쓰고 CSV에는 내보내지 않는다.
+        # The _ fields below are only used to generate weekly logs; not exported to CSV.
         "_sev": sev,
         "_seasonal": seasonal,
         "_base_roas": 2 + rng.random() * 2.4,
@@ -105,8 +105,8 @@ def _draw_churn(sev, seasonal):
 
 
 def weekly_rows(a):
-    """16주 원천 로그. 후반부(ramp)로 갈수록 각 지표가 자기 심각도만큼 꺾인다.
-    계절 업종은 최근에 일시적 딥이 끼지만 본질적 이탈은 아니다."""
+    """16 weeks of raw logs. Toward the back half (ramp) each signal bends down by
+    its own severity. Seasonal verticals get a recent temporary dip — not real churn."""
     sev = a["_sev"]
     wk_budget = a["monthly_budget"] / 4
     base_camp = 16 + a["advertisers"] * 3
@@ -143,8 +143,8 @@ def weekly_rows(a):
 
 
 def product_rows(a):
-    """라이브 코호트의 품목 단위 최근/직전(=한 달 전) 스냅샷.
-    하락분은 매출 비중이 가장 큰 라인에 몰아준다 (대시보드 'Where it's slipping')."""
+    """Live cohort's per-product recent/prior (= a month ago) snapshot. The decline
+    is concentrated on the highest-spend line (dashboard 'Where it's slipping')."""
     risk = a["_sev"]["spend"]
     pool = PRODUCT_POOLS.get(a["vertical"], ["Line A", "Line B", "Line C", "Line D"])[:]
     rng.shuffle(pool)

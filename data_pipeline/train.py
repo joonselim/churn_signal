@@ -1,16 +1,16 @@
 """
-train.py — 원천 CSV → 피처 엔지니어링 → 학습 → 대시보드용 JSON
+train.py — raw CSV → feature engineering → training → dashboard JSON
 
-흐름:
-  1) data/*.csv 를 pandas 로 읽는다.
-  2) 주 단위 로그에서 대시보드가 쓰는 7개 리스크 지표(signals)를 만든다.
-       - 최근 4주(recent) vs 직전 4주(prior) 비교로 추세를 뽑는다.
-  3) 과거(train) 코호트로 로지스틱 회귀를 '학습'해 이탈 확률 → 리스크 점수.
-       - 학습된 계수가 곧 각 지표의 '가중치'다. (대시보드의 수기 가중치를 대체)
-  4) 라이브(live) 코호트를 점수화하고, 품목 분해 + 16주 추세까지 붙여
-     output/agencies.json (대시보드가 그대로 먹을 수 있는 형태)로 떨군다.
+Flow:
+  1) Read data/*.csv with pandas.
+  2) From the weekly logs, build the 7 risk signals the dashboard uses.
+       - Trends come from comparing the last 4 weeks (recent) vs the prior 4 (prior).
+  3) Train a logistic regression on the past (train) cohort: churn prob → risk score.
+       - The learned coefficients ARE each signal's weight (replacing the hand-tuned ones).
+  4) Score the live cohort, attach the product breakdown + 16-week history, and write
+     output/agencies.json (a shape the dashboard can consume directly).
 
-실행:  python3 train.py
+Run:  python3 train.py
 """
 import os
 import json
@@ -32,13 +32,13 @@ REPORT = pd.Timestamp("2026-06-15")
 FEATURES = ["pacingDelta", "spendTrendMoM", "campaignCountDelta", "roasDelta",
             "daysSinceOptimization", "daysSinceContact", "openTickets"]
 
-# 학습된 가중치를 어느 정규화 신호에 곱할지 매핑 (FEATURE → normSignals 키)
+# Maps each learned weight onto its normalized signal (FEATURE → normSignals key)
 NORM_KEY = {"pacingDelta": "pacing", "spendTrendMoM": "spend", "campaignCountDelta": "camp",
             "roasDelta": "roas", "daysSinceOptimization": "opt", "daysSinceContact": "contact",
             "openTickets": "tickets"}
 
 
-# 대시보드 scoring.js 와 동일한 티어 경계
+# Same tier cutoffs as the dashboard's scoring.js
 def tier_of(score):
     if score <= 30: return {"key": "Healthy", "label": "Healthy", "fg": "#0F7A52", "bg": "#E7F4EE", "dot": "#16A06B"}
     if score <= 55: return {"key": "Watch", "label": "Watch", "fg": "#8A6310", "bg": "#FAF0D6", "dot": "#D9A327"}
@@ -46,8 +46,8 @@ def tier_of(score):
     return {"key": "Critical", "label": "Critical", "fg": "#BC1426", "bg": "#FBE1E3", "dot": "#D32436"}
 
 
-# 대시보드 scoring.js 의 normSignals 를 그대로 포팅 — 각 신호를 0..100 위험도로
-# (높을수록 위험) 정규화한다. 방향(부호)은 여기서 도메인 지식으로 못박는다.
+# Port of the dashboard scoring.js normSignals — normalize each signal to a 0..100
+# risk value (higher = riskier). Direction (sign) is fixed here by domain knowledge.
 def norm_signals(s):
     c = lambda x: max(0.0, min(1.0, x))
     return {
@@ -62,18 +62,18 @@ def norm_signals(s):
 
 
 def weighted_score(signals, weights):
-    """대시보드와 동일한 공식(정규화 × 가중합), 단 가중치는 학습된 값."""
+    """Same formula as the dashboard (normalize × weighted sum), but learned weights."""
     nz = norm_signals(signals)
     return round(sum(weights[f] * nz[NORM_KEY[f]] for f in FEATURES))
 
 
 def pct_delta(recent, prior):
-    """직전 대비 변화율(%). prior 가 0 이면 0."""
+    """Percent change vs prior. 0 if prior is 0."""
     return ((recent - prior) / prior * 100) if prior else 0.0
 
 
 def window_signals(g, recent_slice, prior_slice):
-    """주 단위 시계열 g 에서 recent/prior 구간을 잘라 4개 추세 지표를 만든다."""
+    """Slice the recent/prior windows from weekly series g and build the 4 trend signals."""
     r, p = g.iloc[recent_slice], g.iloc[prior_slice]
     return {
         "pacingDelta": round(pct_delta(r["pacing"].mean(), p["pacing"].mean())),
@@ -84,16 +84,16 @@ def window_signals(g, recent_slice, prior_slice):
 
 
 def build_features(agencies, weekly):
-    """에이전시별 7개 지표(현재) + 4개 추세 지표(직전 시점) 산출."""
+    """Per-agency: 7 current signals + 4 trend signals from one period earlier."""
     weekly = weekly.sort_values(["agency_id", "week_start"]).copy()
     weekly["pacing"] = weekly["actual_spend"] / weekly["planned_budget"]
     weekly["roas"] = weekly["revenue"] / weekly["actual_spend"]
 
     cur_rows, prev_rows = [], []
     for aid, g in weekly.groupby("agency_id"):
-        # 현재 뷰: 최근 4주 vs 직전 4주
+        # Current view: last 4 weeks vs prior 4 weeks
         cur = window_signals(g, slice(-4, None), slice(-8, -4))
-        # 한 달 전 뷰: 그 4주 vs 그 직전 4주 (WoW 화살표용)
+        # A month-ago view: those 4 weeks vs the 4 before them (for the WoW arrow)
         prev = window_signals(g, slice(-8, -4), slice(-12, -8))
         cur["agency_id"] = aid
         prev["agency_id"] = aid
@@ -105,13 +105,13 @@ def build_features(agencies, weekly):
     cur = pd.DataFrame(cur_rows)
     prev = pd.DataFrame(prev_rows).add_prefix("prev_").rename(columns={"prev_agency_id": "agency_id"})
 
-    # 이벤트 기반 지표 (경과일)
+    # Event-based signals (elapsed days)
     a = agencies.copy()
     a["last_optimization_date"] = pd.to_datetime(a["last_optimization_date"])
     a["last_contact_date"] = pd.to_datetime(a["last_contact_date"])
     a["daysSinceOptimization"] = (REPORT - a["last_optimization_date"]).dt.days
     a["daysSinceContact"] = (REPORT - a["last_contact_date"]).dt.days
-    # 직전 시점엔 약 일주일 더 짧았다고 본다
+    # One period earlier these were ~a week shorter
     a["prev_daysSinceOptimization"] = (a["daysSinceOptimization"] - 7).clip(lower=0)
     a["prev_daysSinceContact"] = (a["daysSinceContact"] - 7).clip(lower=0)
 
@@ -120,7 +120,7 @@ def build_features(agencies, weekly):
 
 
 def train_model(df):
-    """과거 코호트로 로지스틱 회귀 학습. (파이프라인: 표준화 → 로지스틱)"""
+    """Train logistic regression on the past cohort. (Pipeline: standardize → logistic)"""
     train = df[df["cohort"] == "train"].copy()
     X, y = train[FEATURES], train["churned"].astype(int)
 
@@ -131,7 +131,7 @@ def train_model(df):
     auc = cross_val_score(pipe, X, y, cv=5, scoring="roc_auc").mean()
     pipe.fit(X, y)
 
-    # 표준화 공간 계수 → 절대값 비중으로 정규화하면 '학습된 가중치'가 된다.
+    # Standardized-space coefficients → normalize by absolute share = "learned weights".
     coef = pipe.named_steps["clf"].coef_[0]
     weights = dict(zip(FEATURES, (np.abs(coef) / np.abs(coef).sum()).round(3)))
     return pipe, auc, weights, dict(zip(FEATURES, coef.round(3)))
@@ -183,14 +183,14 @@ def main():
     df, weekly = build_features(agencies, weekly)
     pipe, auc, weights, coef = train_model(df)
 
-    print(f"학습 완료 — 5-fold ROC AUC: {auc:.3f}")
-    print("학습된 지표 가중치 (절대 비중):")
+    print(f"Trained — 5-fold ROC AUC: {auc:.3f}")
+    print("Learned signal weights (absolute share):")
     for k, v in sorted(weights.items(), key=lambda kv: -kv[1]):
         print(f"   {k:<22} {v:>5.1%}   (coef {coef[k]:+.3f})")
 
-    # ---- 라이브 코호트 점수화 ----
-    # 점수 = 대시보드와 같은 (정규화 × 가중합), 가중치만 학습된 값.
-    # 모델 확률(predict_proba)은 검증/참고용으로 같이 남긴다.
+    # ---- Score the live cohort ----
+    # Score = same formula as the dashboard (normalize × weighted sum), learned weights.
+    # The model probability (predict_proba) is kept alongside for validation/reference.
     live = df[df["cohort"] == "live"].copy()
     live["churnProb"] = pipe.predict_proba(live[FEATURES])[:, 1].round(3)
     live["score"] = [weighted_score(signals_dict(live.loc[i]), weights) for i in live.index]
@@ -225,17 +225,17 @@ def main():
     with open(os.path.join(OUT, "agencies.json"), "w") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
     with open(os.path.join(OUT, "model_weights.json"), "w") as f:
-        json.dump({"note": "score = normSignals(signals) · weights  (scoring.js 와 동일 공식, 가중치만 학습)",
+        json.dump({"note": "score = normSignals(signals) · weights  (same formula as scoring.js, weights learned)",
                    "roc_auc": round(float(auc), 3), "weights": weights, "coef": coef,
                    "features": FEATURES}, f, ensure_ascii=False, indent=2)
 
-    # 점검용 평면 CSV
+    # Flat CSV for inspection
     live[["agency_id", "name", "vertical", "score", "prevScore", "churnProb"] + FEATURES] \
         .sort_values("score", ascending=False) \
         .to_csv(os.path.join(OUT, "scored_agencies.csv"), index=False)
 
     tiers = pd.Series([tier_of(s)["label"] for s in live["score"]]).value_counts()
-    print("\n라이브 코호트 티어 분포:")
+    print("\nLive cohort tier distribution:")
     for label in ["Critical", "At-Risk", "Watch", "Healthy"]:
         print(f"   {label:<9} {int(tiers.get(label, 0))}")
     print(f"\n→ output/agencies.json  ({len(out)} agencies)")

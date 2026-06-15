@@ -1,12 +1,14 @@
 """
-mappings.py — 제품(브랜드) → 외부 데이터 키 매핑 (fetch_external.py 가 사용)
+mappings.py — product (brand) → external-data key mapping (used by fetch_external.py)
 
-대시보드의 product 라인은 실제 브랜드라서 외부 데이터의 '조인 키'가 된다.
-  trend  : Google Trends 검색어 (브랜드 기준이 노이즈가 적음)
-  ticker : 상장 모회사/본사 티커 (없으면 None → 비상장/미상장)
-  parent : 주가의 주체(사람이 읽을 이름)
+The dashboard's product lines are real brands, so they serve as the join key for
+external data.
+  trend  : Google Trends search term (brand-level is less noisy)
+  ticker : listed parent/holding-company ticker (None → private/unlisted)
+  parent : the stock's subject (human-readable name)
 
-주의: 일부는 모회사 프록시(약한 신호)다. 비상장(Dyson/Fenty/Coin Master)은 ticker=None.
+Note: some are parent-company proxies (a weak signal). Private names
+(Dyson/Fenty/Coin Master) have ticker=None.
 """
 
 PRODUCT_MAP = {

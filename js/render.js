@@ -393,7 +393,7 @@ Object.assign(App, {
       <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:18px 22px 14px;border-bottom:1px solid #EEF0F3">
         <div>
           <div style="font-size:16px;font-weight:700;letter-spacing:-0.01em">Data pipeline</div>
-          <div style="font-size:12.5px;color:#9AA1A9;margin-top:2px">CSV → pandas 피처 엔지니어링 → 로지스틱 회귀 학습 → 대시보드 JSON</div>
+          <div style="font-size:12.5px;color:#9AA1A9;margin-top:2px">CSV → pandas feature engineering → logistic-regression training → dashboard JSON</div>
         </div>
         <div style="display:flex;align-items:center;gap:10px;flex-shrink:0">
           <a href="${nbUrl}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:5px;text-decoration:none;font-size:12px;font-weight:600;color:#3A3F45;border:1px solid #E0E3E8;border-radius:8px;padding:6px 11px">Notebook on GitHub ↗</a>

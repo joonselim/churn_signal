@@ -1,19 +1,20 @@
 """
-fetch_external.py — 외부 실데이터(Google Trends + 주가) 수집 & 캐시
+fetch_external.py — fetch & cache external real data (Google Trends + stock)
 
-옵션 2: churn 점수와 '독립된' 외부 시장 컨텍스트로 붙인다.
-비공식 API(pytrends/yfinance)는 불안정/레이트리밋이 있으니, 이 스크립트로 **미리**
-뽑아 캐시해 둔다. 데모/면접에서는 라이브 호출 0 — 캐시된 JSON만 읽는다.
+Option 2: attach it as market context that is *independent* of the churn score.
+The unofficial APIs (pytrends/yfinance) are flaky/rate-limited, so this script pulls
+**ahead of time** and caches. In the demo/interview there are zero live calls —
+the dashboard only reads the cached JSON.
 
-  Google Trends (pytrends) → 브랜드 검색 관심도 (주 단위, 0~100 자기정규화)
-  주가 (yfinance)          → 상장 모회사 주봉 종가 (건강도 프록시)
+  Google Trends (pytrends) → brand search interest (weekly, 0~100 self-normalized)
+  Stock (yfinance)         → listed parent's weekly close (a health proxy)
 
-산출물:
-  external/trends.csv     product, date, interest      (원천 캐시)
-  external/stocks.csv     ticker,  date, close         (원천 캐시)
-  output/external.json    product -> {trend/stock 요약 + 미니 시계열}  (대시보드용)
+Outputs:
+  external/trends.csv     term,   date, interest     (raw cache)
+  external/stocks.csv     ticker, date, close        (raw cache)
+  output/external.json    product -> {trend/stock summary + mini series}  (for the dashboard)
 
-실행 (네 로컬에서 1회):  python3 fetch_external.py
+Run (once, on your own machine):  python3 fetch_external.py
 """
 import os
 import csv
@@ -32,7 +33,7 @@ OUT = os.path.join(ROOT, "output")
 os.makedirs(EXT, exist_ok=True)
 os.makedirs(OUT, exist_ok=True)
 
-KEEP = 26          # JSON 에 남길 최근 주 수 (스파크라인용)
+KEEP = 26          # recent weeks to keep in the JSON (for the sparkline)
 TODAY = datetime.date.today().isoformat()
 
 
@@ -44,9 +45,9 @@ def fetch_trends():
     py = TrendReq(hl="en-US", tz=0, retries=2, backoff_factor=0.5)
     terms = sorted({cfg["trend"] for cfg in PRODUCT_MAP.values()})
 
-    # 비공식 API라 공용 IP에서 연속 429 가 잘 난다. 연속 실패가 누적되면
-    # 무한정 매달리지 않고 나머지는 건너뛴다(circuit breaker) — train/대시보드는
-    # 부분 캐시도 graceful 하게 처리한다.
+    # Unofficial API → shared IPs hit repeated 429s. If failures pile up, stop
+    # hammering and skip the rest (circuit breaker) — train/dashboard handle a
+    # partial cache gracefully.
     consecutive_fail, BREAK_AFTER = 0, 6
     for i, term in enumerate(terms):
         if consecutive_fail >= BREAK_AFTER:
@@ -66,16 +67,16 @@ def fetch_trends():
                     ok = True
                 break
             except Exception:
-                time.sleep(3 * (attempt + 1))  # 429 백오프
+                time.sleep(3 * (attempt + 1))  # 429 backoff
         consecutive_fail = 0 if ok else consecutive_fail + 1
         print(f"  trends [{i+1:>2}/{len(terms)}] {term:<22} {'ok' if ok else 'FAILED'}")
-        time.sleep(12.0)  # Trends 는 연속 호출(burst)에 민감 — 넉넉히 띄운다
+        time.sleep(12.0)  # Trends is sensitive to bursts — space calls out generously
 
     _write_csv(os.path.join(EXT, "trends.csv"), ["term", "date", "interest"], rows)
     return series
 
 
-# ---------------- 주가 (yfinance) ----------------
+# ---------------- Stock (yfinance) ----------------
 def fetch_stocks():
     import yfinance as yf
 
@@ -105,9 +106,9 @@ def fetch_stocks():
     return series
 
 
-# ---------------- 요약 계산 ----------------
+# ---------------- Summary calcs ----------------
 def quarter_change(vals):
-    """최근값 vs 약 13주(=1분기) 전. 데이터가 짧으면 가능한 만큼."""
+    """Latest vs ~13 weeks (= one quarter) ago. Uses whatever's available if short."""
     if len(vals) < 2:
         return 0
     ref = vals[-14] if len(vals) > 14 else vals[0]
@@ -115,7 +116,7 @@ def quarter_change(vals):
 
 
 def smoothed_change(vals):
-    """검색 관심도용: 최근 4주 평균 vs 13주 전 4주 평균 (노이즈 완화)."""
+    """For search interest: last-4-week mean vs the 4-week mean 13 weeks ago (less noisy)."""
     if len(vals) < 8:
         return quarter_change(vals)
     recent = sum(vals[-4:]) / 4
@@ -158,11 +159,11 @@ def _write_csv(path, cols, rows):
 
 
 def main():
-    # 주가(yfinance)가 더 안정적이라 먼저 — Trends 가 rate-limit 으로 막혀도
-    # 최소한 주가 컨텍스트는 확보된다.
-    print("주가 수집...")
+    # yfinance is more stable, so fetch it first — even if Trends gets rate-limited,
+    # we still secure the stock context.
+    print("Fetching stocks...")
     stocks = fetch_stocks()
-    print("Google Trends 수집...")
+    print("Fetching Google Trends...")
     trends = fetch_trends()
 
     data = build_external_json(trends, stocks)
@@ -171,7 +172,7 @@ def main():
 
     n_tr = sum(1 for p in data["products"].values() if p["trendSeries"])
     n_st = sum(1 for p in data["products"].values() if p["stockSeries"])
-    print(f"\n→ external/trends.csv, external/stocks.csv  (원천 캐시)")
+    print(f"\n→ external/trends.csv, external/stocks.csv  (raw cache)")
     print(f"→ output/external.json  ({len(data['products'])} products | trends {n_tr} | stocks {n_st})")
 
 
