@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+# 외부 실데이터 (fetch_external.py) — 비공식 API, 캐시 빌드용
+pytrends>=4.9
+yfinance>=0.2

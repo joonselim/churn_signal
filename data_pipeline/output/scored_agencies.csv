@@ -1,0 +1,25 @@
+agency_id,name,vertical,score,prevScore,churnProb,pacingDelta,spendTrendMoM,campaignCountDelta,roasDelta,daysSinceOptimization,daysSinceContact,openTickets
+L0007,Redpine Partners,Beauty,79,60,0.664,-13,-11,-14,-12,28,44,4
+L0023,Vertex Group,Beauty,78,55,0.64,-19,-16,-16,-13,42,41,3
+L0013,Harbor Point Studios,Finance,73,48,0.678,-21,-17,-23,-14,29,33,3
+L0020,Kestrel Media,Retail,70,56,0.677,-20,-20,-18,-11,40,37,0
+L0018,Halcyon Digital,Retail,69,52,0.634,-17,-20,-13,-8,37,40,0
+L0001,Halcyon Studios,CPG,64,52,0.59,-22,-19,-17,-8,40,33,0
+L0011,Meridian Media,Gaming/RMG,62,42,0.524,-28,-28,-9,-11,19,36,2
+L0017,Atlas Collective,Gaming/RMG,61,42,0.323,-16,-18,-14,-13,30,27,5
+L0000,Wildfire Partners,Finance,58,40,0.45,-9,-12,-12,-8,28,32,1
+L0014,Junction Digital,CPG,55,35,0.32,-12,-15,-11,-8,28,28,3
+L0015,Verde Media,CPG,53,39,0.398,-5,-13,-7,-4,13,34,2
+L0022,Brightwave Labs,Finance,51,32,0.468,-11,-5,-16,-4,22,26,0
+L0003,Harbor Point Collective,CPG,44,28,0.328,-14,-7,-15,-3,27,20,0
+L0016,Northgate Partners,Retail,43,32,0.298,-10,-2,-2,2,17,31,0
+L0004,Cobalt Digital,CPG,43,27,0.24,-8,-10,-11,-7,28,21,1
+L0010,Pinnacle Collective,Gaming/RMG,38,25,0.211,-7,-7,-10,-1,21,19,1
+L0002,Aspen Labs,Beauty,37,22,0.273,-7,-8,-11,-5,16,20,0
+L0012,Redpine Partners,CPG,33,21,0.194,-8,0,-1,-2,12,24,0
+L0021,Vantage Studios,Finance,32,19,0.181,-16,-11,-7,-1,13,17,1
+L0008,Kestrel Collective,Retail,31,20,0.188,-14,-8,-10,-8,18,14,0
+L0005,Lantern Labs,CPG,28,18,0.113,-10,-11,-5,-7,27,14,0
+L0006,Maplewood Labs,Finance,27,12,0.16,-2,-1,-11,-6,17,12,0
+L0009,Cobalt Digital,Retail,26,17,0.126,-9,-4,-3,-7,11,16,1
+L0019,Verde Digital,Gaming/RMG,24,11,0.113,-7,-4,-5,-6,13,13,1

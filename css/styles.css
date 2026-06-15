@@ -1,0 +1,11 @@
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#F4F5F7}
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-thumb{background:#D6DAE0;border-radius:8px;border:3px solid #F4F5F7}
+::-webkit-scrollbar-thumb:hover{background:#C2C8D0}
+select{appearance:none;-webkit-appearance:none;font-family:'IBM Plex Sans',sans-serif;cursor:pointer}
+input{font-family:'IBM Plex Sans',sans-serif}
+body{font-family:'IBM Plex Sans',sans-serif;color:#191C20;-webkit-font-smoothing:antialiased}
+.cr-row:hover{background:#FAFBFC}
+.cr-card:hover{border-color:#D2D6DC}
+.cr-closebtn:hover{background:#F4F5F7}

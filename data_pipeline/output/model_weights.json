@@ -1,0 +1,31 @@
+{
+  "note": "score = normSignals(signals) · weights  (scoring.js 와 동일 공식, 가중치만 학습)",
+  "roc_auc": 0.766,
+  "weights": {
+    "pacingDelta": 0.055,
+    "spendTrendMoM": 0.012,
+    "campaignCountDelta": 0.292,
+    "roasDelta": 0.008,
+    "daysSinceOptimization": 0.069,
+    "daysSinceContact": 0.489,
+    "openTickets": 0.074
+  },
+  "coef": {
+    "pacingDelta": -0.094,
+    "spendTrendMoM": 0.021,
+    "campaignCountDelta": -0.501,
+    "roasDelta": -0.014,
+    "daysSinceOptimization": -0.118,
+    "daysSinceContact": 0.839,
+    "openTickets": -0.127
+  },
+  "features": [
+    "pacingDelta",
+    "spendTrendMoM",
+    "campaignCountDelta",
+    "roasDelta",
+    "daysSinceOptimization",
+    "daysSinceContact",
+    "openTickets"
+  ]
+}

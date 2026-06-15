@@ -1,0 +1,3581 @@
+[
+  {
+    "id": "L0007",
+    "name": "Redpine Partners",
+    "vertical": "Beauty",
+    "region": "US-West",
+    "owner": "Priya Anand",
+    "advertisers": 12,
+    "totalSpend": 1240000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 79,
+    "prevScore": 60,
+    "churnProb": 0.664,
+    "tier": "Critical",
+    "signals": {
+      "pacingDelta": -13,
+      "spendTrendMoM": -11,
+      "campaignCountDelta": -14,
+      "roasDelta": -12,
+      "daysSinceOptimization": 28,
+      "daysSinceContact": 44,
+      "openTickets": 4
+    },
+    "prevSignals": {
+      "pacingDelta": -7,
+      "spendTrendMoM": -5,
+      "campaignCountDelta": -7,
+      "roasDelta": -4,
+      "daysSinceOptimization": 21,
+      "daysSinceContact": 37,
+      "openTickets": 3
+    },
+    "history": [
+      {
+        "spend": 315093,
+        "camp": 51,
+        "roas": 3.8
+      },
+      {
+        "spend": 315945,
+        "camp": 51,
+        "roas": 3.71
+      },
+      {
+        "spend": 307493,
+        "camp": 52,
+        "roas": 3.77
+      },
+      {
+        "spend": 316315,
+        "camp": 52,
+        "roas": 3.8
+      },
+      {
+        "spend": 316658,
+        "camp": 53,
+        "roas": 3.77
+      },
+      {
+        "spend": 304353,
+        "camp": 52,
+        "roas": 3.81
+      },
+      {
+        "spend": 302571,
+        "camp": 53,
+        "roas": 3.76
+      },
+      {
+        "spend": 305640,
+        "camp": 52,
+        "roas": 3.8
+      },
+      {
+        "spend": 300145,
+        "camp": 51,
+        "roas": 3.81
+      },
+      {
+        "spend": 304436,
+        "camp": 50,
+        "roas": 3.7
+      },
+      {
+        "spend": 288065,
+        "camp": 48,
+        "roas": 3.56
+      },
+      {
+        "spend": 278296,
+        "camp": 46,
+        "roas": 3.4
+      },
+      {
+        "spend": 266098,
+        "camp": 44,
+        "roas": 3.3
+      },
+      {
+        "spend": 268547,
+        "camp": 44,
+        "roas": 3.3
+      },
+      {
+        "spend": 262097,
+        "camp": 41,
+        "roas": 3.18
+      },
+      {
+        "spend": 240640,
+        "camp": 39,
+        "roas": 3.02
+      }
+    ],
+    "products": [
+      {
+        "name": "Dior Sauvage",
+        "sharePct": 29,
+        "spendMo": 355412,
+        "momPct": -20,
+        "roas": 3.41,
+        "roasDeltaPct": -10,
+        "status": "Falling"
+      },
+      {
+        "name": "Fenty Gloss Bomb",
+        "sharePct": 28,
+        "spendMo": 341787,
+        "momPct": 7,
+        "roas": 3.92,
+        "roasDeltaPct": 3,
+        "status": "Growing"
+      },
+      {
+        "name": "CeraVe Moisturizer",
+        "sharePct": 16,
+        "spendMo": 200236,
+        "momPct": -10,
+        "roas": 3.59,
+        "roasDeltaPct": -5,
+        "status": "Steady"
+      },
+      {
+        "name": "Olaplex No.3",
+        "sharePct": 28,
+        "spendMo": 342564,
+        "momPct": -3,
+        "roas": 3.74,
+        "roasDeltaPct": -1,
+        "status": "Steady"
+      }
+    ]
+  },
+  {
+    "id": "L0023",
+    "name": "Vertex Group",
+    "vertical": "Beauty",
+    "region": "US-East",
+    "owner": "Sofia Lindqvist",
+    "advertisers": 14,
+    "totalSpend": 1810000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 78,
+    "prevScore": 55,
+    "churnProb": 0.64,
+    "tier": "Critical",
+    "signals": {
+      "pacingDelta": -19,
+      "spendTrendMoM": -16,
+      "campaignCountDelta": -16,
+      "roasDelta": -13,
+      "daysSinceOptimization": 42,
+      "daysSinceContact": 41,
+      "openTickets": 3
+    },
+    "prevSignals": {
+      "pacingDelta": -9,
+      "spendTrendMoM": -10,
+      "campaignCountDelta": -7,
+      "roasDelta": -5,
+      "daysSinceOptimization": 35,
+      "daysSinceContact": 34,
+      "openTickets": 0
+    },
+    "history": [
+      {
+        "spend": 452322,
+        "camp": 59,
+        "roas": 2.23
+      },
+      {
+        "spend": 455085,
+        "camp": 58,
+        "roas": 2.22
+      },
+      {
+        "spend": 452044,
+        "camp": 58,
+        "roas": 2.22
+      },
+      {
+        "spend": 462473,
+        "camp": 58,
+        "roas": 2.24
+      },
+      {
+        "spend": 461439,
+        "camp": 58,
+        "roas": 2.21
+      },
+      {
+        "spend": 450938,
+        "camp": 57,
+        "roas": 2.23
+      },
+      {
+        "spend": 453815,
+        "camp": 57,
+        "roas": 2.23
+      },
+      {
+        "spend": 453521,
+        "camp": 57,
+        "roas": 2.22
+      },
+      {
+        "spend": 441995,
+        "camp": 56,
+        "roas": 2.21
+      },
+      {
+        "spend": 414490,
+        "camp": 55,
+        "roas": 2.18
+      },
+      {
+        "spend": 400601,
+        "camp": 52,
+        "roas": 2.1
+      },
+      {
+        "spend": 381055,
+        "camp": 49,
+        "roas": 1.95
+      },
+      {
+        "spend": 378653,
+        "camp": 49,
+        "roas": 1.98
+      },
+      {
+        "spend": 357313,
+        "camp": 45,
+        "roas": 1.83
+      },
+      {
+        "spend": 327836,
+        "camp": 43,
+        "roas": 1.75
+      },
+      {
+        "spend": 313247,
+        "camp": 41,
+        "roas": 1.76
+      }
+    ],
+    "products": [
+      {
+        "name": "Olaplex No.3",
+        "sharePct": 37,
+        "spendMo": 677009,
+        "momPct": -11,
+        "roas": 2.13,
+        "roasDeltaPct": -6,
+        "status": "Falling"
+      },
+      {
+        "name": "CeraVe Moisturizer",
+        "sharePct": 14,
+        "spendMo": 262062,
+        "momPct": 10,
+        "roas": 2.38,
+        "roasDeltaPct": 5,
+        "status": "Growing"
+      },
+      {
+        "name": "Dior Sauvage",
+        "sharePct": 28,
+        "spendMo": 508080,
+        "momPct": -1,
+        "roas": 2.25,
+        "roasDeltaPct": 0,
+        "status": "Steady"
+      },
+      {
+        "name": "Fenty Gloss Bomb",
+        "sharePct": 20,
+        "spendMo": 362849,
+        "momPct": 15,
+        "roas": 2.43,
+        "roasDeltaPct": 8,
+        "status": "Growing"
+      }
+    ]
+  },
+  {
+    "id": "L0013",
+    "name": "Harbor Point Studios",
+    "vertical": "Finance",
+    "region": "US-Central",
+    "owner": "Diego Marin",
+    "advertisers": 4,
+    "totalSpend": 780000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 73,
+    "prevScore": 48,
+    "churnProb": 0.678,
+    "tier": "AtRisk",
+    "signals": {
+      "pacingDelta": -21,
+      "spendTrendMoM": -17,
+      "campaignCountDelta": -23,
+      "roasDelta": -14,
+      "daysSinceOptimization": 29,
+      "daysSinceContact": 33,
+      "openTickets": 3
+    },
+    "prevSignals": {
+      "pacingDelta": -9,
+      "spendTrendMoM": -7,
+      "campaignCountDelta": -11,
+      "roasDelta": -6,
+      "daysSinceOptimization": 22,
+      "daysSinceContact": 26,
+      "openTickets": 1
+    },
+    "history": [
+      {
+        "spend": 197413,
+        "camp": 28,
+        "roas": 4.23
+      },
+      {
+        "spend": 194401,
+        "camp": 28,
+        "roas": 4.17
+      },
+      {
+        "spend": 192631,
+        "camp": 29,
+        "roas": 4.14
+      },
+      {
+        "spend": 191538,
+        "camp": 28,
+        "roas": 4.31
+      },
+      {
+        "spend": 197224,
+        "camp": 28,
+        "roas": 4.26
+      },
+      {
+        "spend": 196010,
+        "camp": 28,
+        "roas": 4.13
+      },
+      {
+        "spend": 194647,
+        "camp": 28,
+        "roas": 4.31
+      },
+      {
+        "spend": 190643,
+        "camp": 28,
+        "roas": 4.22
+      },
+      {
+        "spend": 195685,
+        "camp": 27,
+        "roas": 4.09
+      },
+      {
+        "spend": 186852,
+        "camp": 26,
+        "roas": 4.11
+      },
+      {
+        "spend": 175753,
+        "camp": 24,
+        "roas": 3.91
+      },
+      {
+        "spend": 168652,
+        "camp": 23,
+        "roas": 3.87
+      },
+      {
+        "spend": 162436,
+        "camp": 21,
+        "roas": 3.59
+      },
+      {
+        "spend": 152009,
+        "camp": 20,
+        "roas": 3.49
+      },
+      {
+        "spend": 147764,
+        "camp": 19,
+        "roas": 3.51
+      },
+      {
+        "spend": 143198,
+        "camp": 17,
+        "roas": 3.2
+      }
+    ],
+    "products": [
+      {
+        "name": "Lemonade",
+        "sharePct": 14,
+        "spendMo": 112708,
+        "momPct": 1,
+        "roas": 4.24,
+        "roasDeltaPct": 0,
+        "status": "Steady"
+      },
+      {
+        "name": "SoFi Loans",
+        "sharePct": 25,
+        "spendMo": 197574,
+        "momPct": -6,
+        "roas": 4.09,
+        "roasDeltaPct": -3,
+        "status": "Steady"
+      },
+      {
+        "name": "Robinhood",
+        "sharePct": 27,
+        "spendMo": 212387,
+        "momPct": 10,
+        "roas": 4.44,
+        "roasDeltaPct": 5,
+        "status": "Growing"
+      },
+      {
+        "name": "Chase Sapphire",
+        "sharePct": 33,
+        "spendMo": 257331,
+        "momPct": -36,
+        "roas": 3.47,
+        "roasDeltaPct": -18,
+        "status": "Falling"
+      }
+    ]
+  },
+  {
+    "id": "L0020",
+    "name": "Kestrel Media",
+    "vertical": "Retail",
+    "region": "US-West",
+    "owner": "Marcus Cole",
+    "advertisers": 6,
+    "totalSpend": 1520000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 70,
+    "prevScore": 56,
+    "churnProb": 0.677,
+    "tier": "AtRisk",
+    "signals": {
+      "pacingDelta": -20,
+      "spendTrendMoM": -20,
+      "campaignCountDelta": -18,
+      "roasDelta": -11,
+      "daysSinceOptimization": 40,
+      "daysSinceContact": 37,
+      "openTickets": 0
+    },
+    "prevSignals": {
+      "pacingDelta": -8,
+      "spendTrendMoM": -7,
+      "campaignCountDelta": -9,
+      "roasDelta": -4,
+      "daysSinceOptimization": 33,
+      "daysSinceContact": 30,
+      "openTickets": 3
+    },
+    "history": [
+      {
+        "spend": 383323,
+        "camp": 34,
+        "roas": 4.43
+      },
+      {
+        "spend": 371817,
+        "camp": 34,
+        "roas": 4.33
+      },
+      {
+        "spend": 376959,
+        "camp": 34,
+        "roas": 4.34
+      },
+      {
+        "spend": 370692,
+        "camp": 34,
+        "roas": 4.27
+      },
+      {
+        "spend": 378248,
+        "camp": 34,
+        "roas": 4.42
+      },
+      {
+        "spend": 374988,
+        "camp": 34,
+        "roas": 4.41
+      },
+      {
+        "spend": 387879,
+        "camp": 35,
+        "roas": 4.33
+      },
+      {
+        "spend": 373639,
+        "camp": 33,
+        "roas": 4.4
+      },
+      {
+        "spend": 377058,
+        "camp": 33,
+        "roas": 4.35
+      },
+      {
+        "spend": 358684,
+        "camp": 32,
+        "roas": 4.23
+      },
+      {
+        "spend": 347056,
+        "camp": 30,
+        "roas": 4.22
+      },
+      {
+        "spend": 328118,
+        "camp": 29,
+        "roas": 4.06
+      },
+      {
+        "spend": 307037,
+        "camp": 27,
+        "roas": 3.87
+      },
+      {
+        "spend": 288352,
+        "camp": 26,
+        "roas": 3.79
+      },
+      {
+        "spend": 277525,
+        "camp": 25,
+        "roas": 3.74
+      },
+      {
+        "spend": 251826,
+        "camp": 24,
+        "roas": 3.69
+      }
+    ],
+    "products": [
+      {
+        "name": "Nike Air Force 1",
+        "sharePct": 50,
+        "spendMo": 758562,
+        "momPct": -16,
+        "roas": 4.01,
+        "roasDeltaPct": -8,
+        "status": "Falling"
+      },
+      {
+        "name": "Ray-Ban Aviator",
+        "sharePct": 24,
+        "spendMo": 369057,
+        "momPct": 0,
+        "roas": 4.37,
+        "roasDeltaPct": 0,
+        "status": "Steady"
+      },
+      {
+        "name": "Lululemon Align",
+        "sharePct": 26,
+        "spendMo": 392381,
+        "momPct": -8,
+        "roas": 4.2,
+        "roasDeltaPct": -4,
+        "status": "Steady"
+      }
+    ]
+  },
+  {
+    "id": "L0018",
+    "name": "Halcyon Digital",
+    "vertical": "Retail",
+    "region": "US-East",
+    "owner": "Tomás Vidal",
+    "advertisers": 8,
+    "totalSpend": 490000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 69,
+    "prevScore": 52,
+    "churnProb": 0.634,
+    "tier": "AtRisk",
+    "signals": {
+      "pacingDelta": -17,
+      "spendTrendMoM": -20,
+      "campaignCountDelta": -13,
+      "roasDelta": -8,
+      "daysSinceOptimization": 37,
+      "daysSinceContact": 40,
+      "openTickets": 0
+    },
+    "prevSignals": {
+      "pacingDelta": -7,
+      "spendTrendMoM": -10,
+      "campaignCountDelta": -5,
+      "roasDelta": -7,
+      "daysSinceOptimization": 30,
+      "daysSinceContact": 33,
+      "openTickets": 0
+    },
+    "history": [
+      {
+        "spend": 121563,
+        "camp": 39,
+        "roas": 2.64
+      },
+      {
+        "spend": 122164,
+        "camp": 40,
+        "roas": 2.68
+      },
+      {
+        "spend": 121420,
+        "camp": 40,
+        "roas": 2.69
+      },
+      {
+        "spend": 125493,
+        "camp": 39,
+        "roas": 2.7
+      },
+      {
+        "spend": 124257,
+        "camp": 40,
+        "roas": 2.71
+      },
+      {
+        "spend": 123097,
+        "camp": 39,
+        "roas": 2.69
+      },
+      {
+        "spend": 120005,
+        "camp": 39,
+        "roas": 2.73
+      },
+      {
+        "spend": 120972,
+        "camp": 40,
+        "roas": 2.69
+      },
+      {
+        "spend": 120209,
+        "camp": 39,
+        "roas": 2.6
+      },
+      {
+        "spend": 112315,
+        "camp": 39,
+        "roas": 2.56
+      },
+      {
+        "spend": 106172,
+        "camp": 37,
+        "roas": 2.49
+      },
+      {
+        "spend": 101481,
+        "camp": 35,
+        "roas": 2.43
+      },
+      {
+        "spend": 94819,
+        "camp": 35,
+        "roas": 2.38
+      },
+      {
+        "spend": 90876,
+        "camp": 33,
+        "roas": 2.37
+      },
+      {
+        "spend": 86744,
+        "camp": 32,
+        "roas": 2.33
+      },
+      {
+        "spend": 78414,
+        "camp": 31,
+        "roas": 2.24
+      }
+    ],
+    "products": [
+      {
+        "name": "Nike Air Force 1",
+        "sharePct": 29,
+        "spendMo": 142726,
+        "momPct": -28,
+        "roas": 2.3,
+        "roasDeltaPct": -14,
+        "status": "Falling"
+      },
+      {
+        "name": "Lululemon Align",
+        "sharePct": 28,
+        "spendMo": 134865,
+        "momPct": 8,
+        "roas": 2.78,
+        "roasDeltaPct": 4,
+        "status": "Growing"
+      },
+      {
+        "name": "Dyson V15",
+        "sharePct": 24,
+        "spendMo": 117263,
+        "momPct": 2,
+        "roas": 2.69,
+        "roasDeltaPct": 1,
+        "status": "Steady"
+      },
+      {
+        "name": "Ray-Ban Aviator",
+        "sharePct": 19,
+        "spendMo": 95146,
+        "momPct": 4,
+        "roas": 2.71,
+        "roasDeltaPct": 1,
+        "status": "Steady"
+      }
+    ]
+  },
+  {
+    "id": "L0001",
+    "name": "Halcyon Studios",
+    "vertical": "CPG",
+    "region": "US-Central",
+    "owner": "Diego Marin",
+    "advertisers": 14,
+    "totalSpend": 660000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 64,
+    "prevScore": 52,
+    "churnProb": 0.59,
+    "tier": "AtRisk",
+    "signals": {
+      "pacingDelta": -22,
+      "spendTrendMoM": -19,
+      "campaignCountDelta": -17,
+      "roasDelta": -8,
+      "daysSinceOptimization": 40,
+      "daysSinceContact": 33,
+      "openTickets": 0
+    },
+    "prevSignals": {
+      "pacingDelta": -10,
+      "spendTrendMoM": -6,
+      "campaignCountDelta": -9,
+      "roasDelta": -6,
+      "daysSinceOptimization": 33,
+      "daysSinceContact": 26,
+      "openTickets": 3
+    },
+    "history": [
+      {
+        "spend": 164790,
+        "camp": 58,
+        "roas": 3.01
+      },
+      {
+        "spend": 164564,
+        "camp": 57,
+        "roas": 3.1
+      },
+      {
+        "spend": 168801,
+        "camp": 57,
+        "roas": 3.11
+      },
+      {
+        "spend": 162450,
+        "camp": 57,
+        "roas": 3.0
+      },
+      {
+        "spend": 165309,
+        "camp": 57,
+        "roas": 3.07
+      },
+      {
+        "spend": 161464,
+        "camp": 59,
+        "roas": 3.14
+      },
+      {
+        "spend": 163019,
+        "camp": 58,
+        "roas": 3.05
+      },
+      {
+        "spend": 163014,
+        "camp": 59,
+        "roas": 3.09
+      },
+      {
+        "spend": 162984,
+        "camp": 56,
+        "roas": 2.97
+      },
+      {
+        "spend": 157227,
+        "camp": 54,
+        "roas": 2.99
+      },
+      {
+        "spend": 150061,
+        "camp": 52,
+        "roas": 2.84
+      },
+      {
+        "spend": 144818,
+        "camp": 50,
+        "roas": 2.81
+      },
+      {
+        "spend": 137561,
+        "camp": 47,
+        "roas": 2.69
+      },
+      {
+        "spend": 128269,
+        "camp": 45,
+        "roas": 2.71
+      },
+      {
+        "spend": 122462,
+        "camp": 42,
+        "roas": 2.65
+      },
+      {
+        "spend": 111717,
+        "camp": 41,
+        "roas": 2.62
+      }
+    ],
+    "products": [
+      {
+        "name": "Tide Pods",
+        "sharePct": 36,
+        "spendMo": 234348,
+        "momPct": 1,
+        "roas": 3.08,
+        "roasDeltaPct": 0,
+        "status": "Steady"
+      },
+      {
+        "name": "Coca-Cola Zero",
+        "sharePct": 20,
+        "spendMo": 134868,
+        "momPct": -11,
+        "roas": 2.91,
+        "roasDeltaPct": -5,
+        "status": "Falling"
+      },
+      {
+        "name": "Doritos Nacho",
+        "sharePct": 44,
+        "spendMo": 290784,
+        "momPct": -39,
+        "roas": 2.47,
+        "roasDeltaPct": -20,
+        "status": "Falling"
+      }
+    ]
+  },
+  {
+    "id": "L0011",
+    "name": "Meridian Media",
+    "vertical": "Gaming/RMG",
+    "region": "US-East",
+    "owner": "Marcus Cole",
+    "advertisers": 9,
+    "totalSpend": 260000,
+    "seasonal": true,
+    "seasonalDip": 19,
+    "seasonalSpendDip": 16,
+    "score": 62,
+    "prevScore": 42,
+    "churnProb": 0.524,
+    "tier": "AtRisk",
+    "signals": {
+      "pacingDelta": -28,
+      "spendTrendMoM": -28,
+      "campaignCountDelta": -9,
+      "roasDelta": -11,
+      "daysSinceOptimization": 19,
+      "daysSinceContact": 36,
+      "openTickets": 2
+    },
+    "prevSignals": {
+      "pacingDelta": -13,
+      "spendTrendMoM": -13,
+      "campaignCountDelta": -4,
+      "roasDelta": -3,
+      "daysSinceOptimization": 12,
+      "daysSinceContact": 29,
+      "openTickets": 0
+    },
+    "history": [
+      {
+        "spend": 65913,
+        "camp": 42,
+        "roas": 2.79
+      },
+      {
+        "spend": 63773,
+        "camp": 43,
+        "roas": 2.79
+      },
+      {
+        "spend": 63863,
+        "camp": 43,
+        "roas": 2.8
+      },
+      {
+        "spend": 63426,
+        "camp": 44,
+        "roas": 2.72
+      },
+      {
+        "spend": 64559,
+        "camp": 44,
+        "roas": 2.79
+      },
+      {
+        "spend": 65753,
+        "camp": 43,
+        "roas": 2.76
+      },
+      {
+        "spend": 65702,
+        "camp": 43,
+        "roas": 2.7
+      },
+      {
+        "spend": 64817,
+        "camp": 43,
+        "roas": 2.76
+      },
+      {
+        "spend": 63665,
+        "camp": 43,
+        "roas": 2.76
+      },
+      {
+        "spend": 57512,
+        "camp": 42,
+        "roas": 2.63
+      },
+      {
+        "spend": 53303,
+        "camp": 41,
+        "roas": 2.66
+      },
+      {
+        "spend": 51183,
+        "camp": 40,
+        "roas": 2.59
+      },
+      {
+        "spend": 46958,
+        "camp": 38,
+        "roas": 2.51
+      },
+      {
+        "spend": 43379,
+        "camp": 39,
+        "roas": 2.37
+      },
+      {
+        "spend": 39008,
+        "camp": 37,
+        "roas": 2.34
+      },
+      {
+        "spend": 32785,
+        "camp": 37,
+        "roas": 2.24
+      }
+    ],
+    "products": [
+      {
+        "name": "Coin Master",
+        "sharePct": 31,
+        "spendMo": 81890,
+        "momPct": -3,
+        "roas": 2.72,
+        "roasDeltaPct": -1,
+        "status": "Steady"
+      },
+      {
+        "name": "Clash of Clans",
+        "sharePct": 46,
+        "spendMo": 119875,
+        "momPct": -24,
+        "roas": 2.43,
+        "roasDeltaPct": -12,
+        "status": "Falling"
+      },
+      {
+        "name": "Candy Crush",
+        "sharePct": 22,
+        "spendMo": 58235,
+        "momPct": -8,
+        "roas": 2.65,
+        "roasDeltaPct": -4,
+        "status": "Steady"
+      }
+    ]
+  },
+  {
+    "id": "L0017",
+    "name": "Atlas Collective",
+    "vertical": "Gaming/RMG",
+    "region": "US-East",
+    "owner": "Diego Marin",
+    "advertisers": 4,
+    "totalSpend": 1050000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 61,
+    "prevScore": 42,
+    "churnProb": 0.323,
+    "tier": "AtRisk",
+    "signals": {
+      "pacingDelta": -16,
+      "spendTrendMoM": -18,
+      "campaignCountDelta": -14,
+      "roasDelta": -13,
+      "daysSinceOptimization": 30,
+      "daysSinceContact": 27,
+      "openTickets": 5
+    },
+    "prevSignals": {
+      "pacingDelta": -8,
+      "spendTrendMoM": -9,
+      "campaignCountDelta": -8,
+      "roasDelta": -4,
+      "daysSinceOptimization": 23,
+      "daysSinceContact": 20,
+      "openTickets": 4
+    },
+    "history": [
+      {
+        "spend": 258979,
+        "camp": 28,
+        "roas": 2.93
+      },
+      {
+        "spend": 258354,
+        "camp": 28,
+        "roas": 2.87
+      },
+      {
+        "spend": 261958,
+        "camp": 27,
+        "roas": 2.86
+      },
+      {
+        "spend": 265290,
+        "camp": 28,
+        "roas": 2.81
+      },
+      {
+        "spend": 257983,
+        "camp": 28,
+        "roas": 2.8
+      },
+      {
+        "spend": 260063,
+        "camp": 28,
+        "roas": 2.86
+      },
+      {
+        "spend": 263891,
+        "camp": 28,
+        "roas": 2.8
+      },
+      {
+        "spend": 259615,
+        "camp": 28,
+        "roas": 2.91
+      },
+      {
+        "spend": 251985,
+        "camp": 27,
+        "roas": 2.79
+      },
+      {
+        "spend": 244709,
+        "camp": 26,
+        "roas": 2.79
+      },
+      {
+        "spend": 233689,
+        "camp": 26,
+        "roas": 2.73
+      },
+      {
+        "spend": 218331,
+        "camp": 24,
+        "roas": 2.65
+      },
+      {
+        "spend": 210702,
+        "camp": 23,
+        "roas": 2.46
+      },
+      {
+        "spend": 199487,
+        "camp": 23,
+        "roas": 2.42
+      },
+      {
+        "spend": 189846,
+        "camp": 22,
+        "roas": 2.35
+      },
+      {
+        "spend": 174716,
+        "camp": 21,
+        "roas": 2.32
+      }
+    ],
+    "products": [
+      {
+        "name": "DraftKings",
+        "sharePct": 19,
+        "spendMo": 194508,
+        "momPct": 14,
+        "roas": 3.06,
+        "roasDeltaPct": 7,
+        "status": "Growing"
+      },
+      {
+        "name": "Clash of Clans",
+        "sharePct": 34,
+        "spendMo": 360683,
+        "momPct": 9,
+        "roas": 2.99,
+        "roasDeltaPct": 5,
+        "status": "Growing"
+      },
+      {
+        "name": "Candy Crush",
+        "sharePct": 47,
+        "spendMo": 494809,
+        "momPct": -10,
+        "roas": 2.71,
+        "roasDeltaPct": -5,
+        "status": "Steady"
+      }
+    ]
+  },
+  {
+    "id": "L0000",
+    "name": "Wildfire Partners",
+    "vertical": "Finance",
+    "region": "US-East",
+    "owner": "Sofia Lindqvist",
+    "advertisers": 21,
+    "totalSpend": 570000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 58,
+    "prevScore": 40,
+    "churnProb": 0.45,
+    "tier": "AtRisk",
+    "signals": {
+      "pacingDelta": -9,
+      "spendTrendMoM": -12,
+      "campaignCountDelta": -12,
+      "roasDelta": -8,
+      "daysSinceOptimization": 28,
+      "daysSinceContact": 32,
+      "openTickets": 1
+    },
+    "prevSignals": {
+      "pacingDelta": -5,
+      "spendTrendMoM": -6,
+      "campaignCountDelta": -6,
+      "roasDelta": -6,
+      "daysSinceOptimization": 21,
+      "daysSinceContact": 25,
+      "openTickets": 0
+    },
+    "history": [
+      {
+        "spend": 142959,
+        "camp": 78,
+        "roas": 3.99
+      },
+      {
+        "spend": 140018,
+        "camp": 78,
+        "roas": 4.09
+      },
+      {
+        "spend": 142579,
+        "camp": 80,
+        "roas": 3.99
+      },
+      {
+        "spend": 141469,
+        "camp": 79,
+        "roas": 3.99
+      },
+      {
+        "spend": 140516,
+        "camp": 78,
+        "roas": 4.04
+      },
+      {
+        "spend": 140406,
+        "camp": 79,
+        "roas": 3.99
+      },
+      {
+        "spend": 141489,
+        "camp": 78,
+        "roas": 3.92
+      },
+      {
+        "spend": 143815,
+        "camp": 78,
+        "roas": 4.04
+      },
+      {
+        "spend": 138982,
+        "camp": 77,
+        "roas": 3.94
+      },
+      {
+        "spend": 138158,
+        "camp": 74,
+        "roas": 3.78
+      },
+      {
+        "spend": 131198,
+        "camp": 73,
+        "roas": 3.71
+      },
+      {
+        "spend": 126129,
+        "camp": 69,
+        "roas": 3.61
+      },
+      {
+        "spend": 124112,
+        "camp": 68,
+        "roas": 3.58
+      },
+      {
+        "spend": 116425,
+        "camp": 67,
+        "roas": 3.5
+      },
+      {
+        "spend": 115462,
+        "camp": 63,
+        "roas": 3.36
+      },
+      {
+        "spend": 112688,
+        "camp": 61,
+        "roas": 3.34
+      }
+    ],
+    "products": [
+      {
+        "name": "Robinhood",
+        "sharePct": 42,
+        "spendMo": 239922,
+        "momPct": -13,
+        "roas": 3.76,
+        "roasDeltaPct": -6,
+        "status": "Falling"
+      },
+      {
+        "name": "SoFi Loans",
+        "sharePct": 21,
+        "spendMo": 121328,
+        "momPct": -11,
+        "roas": 3.79,
+        "roasDeltaPct": -6,
+        "status": "Falling"
+      },
+      {
+        "name": "Chase Sapphire",
+        "sharePct": 37,
+        "spendMo": 208750,
+        "momPct": 1,
+        "roas": 4.03,
+        "roasDeltaPct": 0,
+        "status": "Steady"
+      }
+    ]
+  },
+  {
+    "id": "L0014",
+    "name": "Junction Digital",
+    "vertical": "CPG",
+    "region": "US-East",
+    "owner": "Natalia Reyes",
+    "advertisers": 9,
+    "totalSpend": 320000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 55,
+    "prevScore": 35,
+    "churnProb": 0.32,
+    "tier": "Watch",
+    "signals": {
+      "pacingDelta": -12,
+      "spendTrendMoM": -15,
+      "campaignCountDelta": -11,
+      "roasDelta": -8,
+      "daysSinceOptimization": 28,
+      "daysSinceContact": 28,
+      "openTickets": 3
+    },
+    "prevSignals": {
+      "pacingDelta": -4,
+      "spendTrendMoM": -9,
+      "campaignCountDelta": -6,
+      "roasDelta": -2,
+      "daysSinceOptimization": 21,
+      "daysSinceContact": 21,
+      "openTickets": 0
+    },
+    "history": [
+      {
+        "spend": 79460,
+        "camp": 43,
+        "roas": 2.22
+      },
+      {
+        "spend": 79081,
+        "camp": 43,
+        "roas": 2.23
+      },
+      {
+        "spend": 81685,
+        "camp": 42,
+        "roas": 2.18
+      },
+      {
+        "spend": 81214,
+        "camp": 43,
+        "roas": 2.24
+      },
+      {
+        "spend": 80367,
+        "camp": 43,
+        "roas": 2.26
+      },
+      {
+        "spend": 79985,
+        "camp": 43,
+        "roas": 2.17
+      },
+      {
+        "spend": 79472,
+        "camp": 43,
+        "roas": 2.17
+      },
+      {
+        "spend": 81703,
+        "camp": 42,
+        "roas": 2.17
+      },
+      {
+        "spend": 79361,
+        "camp": 42,
+        "roas": 2.23
+      },
+      {
+        "spend": 75085,
+        "camp": 41,
+        "roas": 2.16
+      },
+      {
+        "spend": 71035,
+        "camp": 40,
+        "roas": 2.07
+      },
+      {
+        "spend": 68569,
+        "camp": 38,
+        "roas": 2.13
+      },
+      {
+        "spend": 67777,
+        "camp": 38,
+        "roas": 2.0
+      },
+      {
+        "spend": 63400,
+        "camp": 36,
+        "roas": 1.99
+      },
+      {
+        "spend": 60568,
+        "camp": 35,
+        "roas": 2.0
+      },
+      {
+        "spend": 56960,
+        "camp": 34,
+        "roas": 1.89
+      }
+    ],
+    "products": [
+      {
+        "name": "Doritos Nacho",
+        "sharePct": 25,
+        "spendMo": 78989,
+        "momPct": -4,
+        "roas": 2.16,
+        "roasDeltaPct": -2,
+        "status": "Steady"
+      },
+      {
+        "name": "Dove Body Wash",
+        "sharePct": 19,
+        "spendMo": 62323,
+        "momPct": -3,
+        "roas": 2.18,
+        "roasDeltaPct": -1,
+        "status": "Steady"
+      },
+      {
+        "name": "Tide Pods",
+        "sharePct": 16,
+        "spendMo": 52766,
+        "momPct": -13,
+        "roas": 2.06,
+        "roasDeltaPct": -7,
+        "status": "Falling"
+      },
+      {
+        "name": "Coca-Cola Zero",
+        "sharePct": 39,
+        "spendMo": 125922,
+        "momPct": -32,
+        "roas": 1.85,
+        "roasDeltaPct": -16,
+        "status": "Falling"
+      }
+    ]
+  },
+  {
+    "id": "L0015",
+    "name": "Verde Media",
+    "vertical": "CPG",
+    "region": "US-East",
+    "owner": "Priya Anand",
+    "advertisers": 15,
+    "totalSpend": 1420000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 53,
+    "prevScore": 39,
+    "churnProb": 0.398,
+    "tier": "Watch",
+    "signals": {
+      "pacingDelta": -5,
+      "spendTrendMoM": -13,
+      "campaignCountDelta": -7,
+      "roasDelta": -4,
+      "daysSinceOptimization": 13,
+      "daysSinceContact": 34,
+      "openTickets": 2
+    },
+    "prevSignals": {
+      "pacingDelta": -3,
+      "spendTrendMoM": -8,
+      "campaignCountDelta": -4,
+      "roasDelta": -2,
+      "daysSinceOptimization": 6,
+      "daysSinceContact": 27,
+      "openTickets": 1
+    },
+    "history": [
+      {
+        "spend": 348490,
+        "camp": 61,
+        "roas": 3.18
+      },
+      {
+        "spend": 356723,
+        "camp": 61,
+        "roas": 3.23
+      },
+      {
+        "spend": 360456,
+        "camp": 62,
+        "roas": 3.27
+      },
+      {
+        "spend": 359644,
+        "camp": 61,
+        "roas": 3.2
+      },
+      {
+        "spend": 363307,
+        "camp": 61,
+        "roas": 3.26
+      },
+      {
+        "spend": 362502,
+        "camp": 60,
+        "roas": 3.19
+      },
+      {
+        "spend": 355721,
+        "camp": 61,
+        "roas": 3.21
+      },
+      {
+        "spend": 358213,
+        "camp": 60,
+        "roas": 3.25
+      },
+      {
+        "spend": 350484,
+        "camp": 61,
+        "roas": 3.21
+      },
+      {
+        "spend": 335471,
+        "camp": 59,
+        "roas": 3.11
+      },
+      {
+        "spend": 332491,
+        "camp": 57,
+        "roas": 3.18
+      },
+      {
+        "spend": 307245,
+        "camp": 56,
+        "roas": 3.12
+      },
+      {
+        "spend": 308786,
+        "camp": 56,
+        "roas": 3.03
+      },
+      {
+        "spend": 299658,
+        "camp": 56,
+        "roas": 3.06
+      },
+      {
+        "spend": 273580,
+        "camp": 53,
+        "roas": 3.03
+      },
+      {
+        "spend": 273450,
+        "camp": 52,
+        "roas": 2.93
+      }
+    ],
+    "products": [
+      {
+        "name": "Coca-Cola Zero",
+        "sharePct": 35,
+        "spendMo": 493092,
+        "momPct": 8,
+        "roas": 3.33,
+        "roasDeltaPct": 4,
+        "status": "Growing"
+      },
+      {
+        "name": "Doritos Nacho",
+        "sharePct": 38,
+        "spendMo": 541559,
+        "momPct": -22,
+        "roas": 2.85,
+        "roasDeltaPct": -11,
+        "status": "Falling"
+      },
+      {
+        "name": "Dove Body Wash",
+        "sharePct": 27,
+        "spendMo": 385349,
+        "momPct": -10,
+        "roas": 3.05,
+        "roasDeltaPct": -5,
+        "status": "Steady"
+      }
+    ]
+  },
+  {
+    "id": "L0022",
+    "name": "Brightwave Labs",
+    "vertical": "Finance",
+    "region": "US-West",
+    "owner": "Tomás Vidal",
+    "advertisers": 9,
+    "totalSpend": 1810000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 51,
+    "prevScore": 32,
+    "churnProb": 0.468,
+    "tier": "Watch",
+    "signals": {
+      "pacingDelta": -11,
+      "spendTrendMoM": -5,
+      "campaignCountDelta": -16,
+      "roasDelta": -4,
+      "daysSinceOptimization": 22,
+      "daysSinceContact": 26,
+      "openTickets": 0
+    },
+    "prevSignals": {
+      "pacingDelta": -5,
+      "spendTrendMoM": -2,
+      "campaignCountDelta": -7,
+      "roasDelta": -2,
+      "daysSinceOptimization": 15,
+      "daysSinceContact": 19,
+      "openTickets": 0
+    },
+    "history": [
+      {
+        "spend": 454435,
+        "camp": 42,
+        "roas": 3.55
+      },
+      {
+        "spend": 453505,
+        "camp": 44,
+        "roas": 3.38
+      },
+      {
+        "spend": 451553,
+        "camp": 43,
+        "roas": 3.51
+      },
+      {
+        "spend": 450655,
+        "camp": 43,
+        "roas": 3.51
+      },
+      {
+        "spend": 461373,
+        "camp": 43,
+        "roas": 3.44
+      },
+      {
+        "spend": 448294,
+        "camp": 42,
+        "roas": 3.47
+      },
+      {
+        "spend": 461882,
+        "camp": 43,
+        "roas": 3.39
+      },
+      {
+        "spend": 446667,
+        "camp": 43,
+        "roas": 3.51
+      },
+      {
+        "spend": 448838,
+        "camp": 43,
+        "roas": 3.5
+      },
+      {
+        "spend": 447500,
+        "camp": 40,
+        "roas": 3.42
+      },
+      {
+        "spend": 446159,
+        "camp": 39,
+        "roas": 3.37
+      },
+      {
+        "spend": 446045,
+        "camp": 37,
+        "roas": 3.29
+      },
+      {
+        "spend": 433136,
+        "camp": 36,
+        "roas": 3.31
+      },
+      {
+        "spend": 432282,
+        "camp": 35,
+        "roas": 3.31
+      },
+      {
+        "spend": 419144,
+        "camp": 32,
+        "roas": 3.27
+      },
+      {
+        "spend": 418619,
+        "camp": 30,
+        "roas": 3.19
+      }
+    ],
+    "products": [
+      {
+        "name": "Chase Sapphire",
+        "sharePct": 49,
+        "spendMo": 890116,
+        "momPct": -16,
+        "roas": 3.19,
+        "roasDeltaPct": -8,
+        "status": "Falling"
+      },
+      {
+        "name": "Robinhood",
+        "sharePct": 20,
+        "spendMo": 362855,
+        "momPct": 1,
+        "roas": 3.49,
+        "roasDeltaPct": 1,
+        "status": "Steady"
+      },
+      {
+        "name": "Lemonade",
+        "sharePct": 31,
+        "spendMo": 557029,
+        "momPct": -16,
+        "roas": 3.19,
+        "roasDeltaPct": -8,
+        "status": "Falling"
+      }
+    ]
+  },
+  {
+    "id": "L0003",
+    "name": "Harbor Point Collective",
+    "vertical": "CPG",
+    "region": "US-West",
+    "owner": "Diego Marin",
+    "advertisers": 5,
+    "totalSpend": 2240000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 44,
+    "prevScore": 28,
+    "churnProb": 0.328,
+    "tier": "Watch",
+    "signals": {
+      "pacingDelta": -14,
+      "spendTrendMoM": -7,
+      "campaignCountDelta": -15,
+      "roasDelta": -3,
+      "daysSinceOptimization": 27,
+      "daysSinceContact": 20,
+      "openTickets": 0
+    },
+    "prevSignals": {
+      "pacingDelta": -6,
+      "spendTrendMoM": -3,
+      "campaignCountDelta": -6,
+      "roasDelta": 0,
+      "daysSinceOptimization": 20,
+      "daysSinceContact": 13,
+      "openTickets": 2
+    },
+    "history": [
+      {
+        "spend": 556584,
+        "camp": 31,
+        "roas": 2.97
+      },
+      {
+        "spend": 546165,
+        "camp": 31,
+        "roas": 3.03
+      },
+      {
+        "spend": 561291,
+        "camp": 31,
+        "roas": 2.96
+      },
+      {
+        "spend": 564331,
+        "camp": 31,
+        "roas": 3.05
+      },
+      {
+        "spend": 553488,
+        "camp": 31,
+        "roas": 2.97
+      },
+      {
+        "spend": 547136,
+        "camp": 31,
+        "roas": 3.01
+      },
+      {
+        "spend": 550258,
+        "camp": 32,
+        "roas": 2.98
+      },
+      {
+        "spend": 573074,
+        "camp": 31,
+        "roas": 3.08
+      },
+      {
+        "spend": 560199,
+        "camp": 31,
+        "roas": 3.01
+      },
+      {
+        "spend": 546538,
+        "camp": 30,
+        "roas": 2.98
+      },
+      {
+        "spend": 528427,
+        "camp": 28,
+        "roas": 3.06
+      },
+      {
+        "spend": 521444,
+        "camp": 28,
+        "roas": 2.96
+      },
+      {
+        "spend": 504745,
+        "camp": 26,
+        "roas": 2.88
+      },
+      {
+        "spend": 518534,
+        "camp": 26,
+        "roas": 2.9
+      },
+      {
+        "spend": 502519,
+        "camp": 25,
+        "roas": 2.9
+      },
+      {
+        "spend": 473012,
+        "camp": 23,
+        "roas": 2.95
+      }
+    ],
+    "products": [
+      {
+        "name": "Coca-Cola Zero",
+        "sharePct": 17,
+        "spendMo": 373006,
+        "momPct": -5,
+        "roas": 2.96,
+        "roasDeltaPct": -2,
+        "status": "Steady"
+      },
+      {
+        "name": "Tide Pods",
+        "sharePct": 28,
+        "spendMo": 627791,
+        "momPct": 6,
+        "roas": 3.13,
+        "roasDeltaPct": 3,
+        "status": "Steady"
+      },
+      {
+        "name": "Dove Body Wash",
+        "sharePct": 19,
+        "spendMo": 433730,
+        "momPct": 3,
+        "roas": 3.08,
+        "roasDeltaPct": 2,
+        "status": "Steady"
+      },
+      {
+        "name": "Doritos Nacho",
+        "sharePct": 36,
+        "spendMo": 805472,
+        "momPct": 9,
+        "roas": 3.18,
+        "roasDeltaPct": 5,
+        "status": "Growing"
+      }
+    ]
+  },
+  {
+    "id": "L0004",
+    "name": "Cobalt Digital",
+    "vertical": "CPG",
+    "region": "US-Central",
+    "owner": "Sofia Lindqvist",
+    "advertisers": 15,
+    "totalSpend": 1820000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 43,
+    "prevScore": 27,
+    "churnProb": 0.24,
+    "tier": "Watch",
+    "signals": {
+      "pacingDelta": -8,
+      "spendTrendMoM": -10,
+      "campaignCountDelta": -11,
+      "roasDelta": -7,
+      "daysSinceOptimization": 28,
+      "daysSinceContact": 21,
+      "openTickets": 1
+    },
+    "prevSignals": {
+      "pacingDelta": -5,
+      "spendTrendMoM": -5,
+      "campaignCountDelta": -5,
+      "roasDelta": -3,
+      "daysSinceOptimization": 21,
+      "daysSinceContact": 14,
+      "openTickets": 1
+    },
+    "history": [
+      {
+        "spend": 451292,
+        "camp": 60,
+        "roas": 3.54
+      },
+      {
+        "spend": 466042,
+        "camp": 60,
+        "roas": 3.49
+      },
+      {
+        "spend": 451287,
+        "camp": 61,
+        "roas": 3.43
+      },
+      {
+        "spend": 454193,
+        "camp": 62,
+        "roas": 3.43
+      },
+      {
+        "spend": 459056,
+        "camp": 61,
+        "roas": 3.41
+      },
+      {
+        "spend": 457274,
+        "camp": 60,
+        "roas": 3.5
+      },
+      {
+        "spend": 458695,
+        "camp": 60,
+        "roas": 3.4
+      },
+      {
+        "spend": 446526,
+        "camp": 62,
+        "roas": 3.54
+      },
+      {
+        "spend": 445030,
+        "camp": 60,
+        "roas": 3.42
+      },
+      {
+        "spend": 436766,
+        "camp": 59,
+        "roas": 3.44
+      },
+      {
+        "spend": 427226,
+        "camp": 57,
+        "roas": 3.41
+      },
+      {
+        "spend": 412549,
+        "camp": 55,
+        "roas": 3.2
+      },
+      {
+        "spend": 397439,
+        "camp": 53,
+        "roas": 3.16
+      },
+      {
+        "spend": 399360,
+        "camp": 53,
+        "roas": 3.2
+      },
+      {
+        "spend": 391125,
+        "camp": 50,
+        "roas": 3.05
+      },
+      {
+        "spend": 363324,
+        "camp": 49,
+        "roas": 3.15
+      }
+    ],
+    "products": [
+      {
+        "name": "Coca-Cola Zero",
+        "sharePct": 26,
+        "spendMo": 473182,
+        "momPct": -9,
+        "roas": 3.32,
+        "roasDeltaPct": -4,
+        "status": "Steady"
+      },
+      {
+        "name": "Dove Body Wash",
+        "sharePct": 36,
+        "spendMo": 654401,
+        "momPct": 13,
+        "roas": 3.7,
+        "roasDeltaPct": 7,
+        "status": "Growing"
+      },
+      {
+        "name": "Doritos Nacho",
+        "sharePct": 38,
+        "spendMo": 692417,
+        "momPct": -21,
+        "roas": 3.1,
+        "roasDeltaPct": -11,
+        "status": "Falling"
+      }
+    ]
+  },
+  {
+    "id": "L0016",
+    "name": "Northgate Partners",
+    "vertical": "Retail",
+    "region": "US-Central",
+    "owner": "Natalia Reyes",
+    "advertisers": 6,
+    "totalSpend": 760000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 43,
+    "prevScore": 32,
+    "churnProb": 0.298,
+    "tier": "Watch",
+    "signals": {
+      "pacingDelta": -10,
+      "spendTrendMoM": -2,
+      "campaignCountDelta": -2,
+      "roasDelta": 2,
+      "daysSinceOptimization": 17,
+      "daysSinceContact": 31,
+      "openTickets": 0
+    },
+    "prevSignals": {
+      "pacingDelta": -6,
+      "spendTrendMoM": -3,
+      "campaignCountDelta": -1,
+      "roasDelta": 1,
+      "daysSinceOptimization": 10,
+      "daysSinceContact": 24,
+      "openTickets": 0
+    },
+    "history": [
+      {
+        "spend": 192749,
+        "camp": 34,
+        "roas": 2.33
+      },
+      {
+        "spend": 188391,
+        "camp": 34,
+        "roas": 2.3
+      },
+      {
+        "spend": 189113,
+        "camp": 34,
+        "roas": 2.32
+      },
+      {
+        "spend": 185619,
+        "camp": 34,
+        "roas": 2.33
+      },
+      {
+        "spend": 192261,
+        "camp": 34,
+        "roas": 2.3
+      },
+      {
+        "spend": 194517,
+        "camp": 33,
+        "roas": 2.28
+      },
+      {
+        "spend": 188577,
+        "camp": 33,
+        "roas": 2.33
+      },
+      {
+        "spend": 191020,
+        "camp": 34,
+        "roas": 2.26
+      },
+      {
+        "spend": 185136,
+        "camp": 34,
+        "roas": 2.33
+      },
+      {
+        "spend": 191421,
+        "camp": 33,
+        "roas": 2.28
+      },
+      {
+        "spend": 186669,
+        "camp": 33,
+        "roas": 2.33
+      },
+      {
+        "spend": 182995,
+        "camp": 32,
+        "roas": 2.3
+      },
+      {
+        "spend": 185683,
+        "camp": 32,
+        "roas": 2.36
+      },
+      {
+        "spend": 182632,
+        "camp": 33,
+        "roas": 2.3
+      },
+      {
+        "spend": 187342,
+        "camp": 33,
+        "roas": 2.37
+      },
+      {
+        "spend": 178332,
+        "camp": 31,
+        "roas": 2.39
+      }
+    ],
+    "products": [
+      {
+        "name": "Ray-Ban Aviator",
+        "sharePct": 53,
+        "spendMo": 401990,
+        "momPct": -11,
+        "roas": 2.18,
+        "roasDeltaPct": -6,
+        "status": "Falling"
+      },
+      {
+        "name": "Dyson V15",
+        "sharePct": 23,
+        "spendMo": 172633,
+        "momPct": 12,
+        "roas": 2.45,
+        "roasDeltaPct": 6,
+        "status": "Growing"
+      },
+      {
+        "name": "Lululemon Align",
+        "sharePct": 24,
+        "spendMo": 185378,
+        "momPct": 4,
+        "roas": 2.35,
+        "roasDeltaPct": 2,
+        "status": "Steady"
+      }
+    ]
+  },
+  {
+    "id": "L0010",
+    "name": "Pinnacle Collective",
+    "vertical": "Gaming/RMG",
+    "region": "US-West",
+    "owner": "Tomás Vidal",
+    "advertisers": 14,
+    "totalSpend": 1060000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 38,
+    "prevScore": 25,
+    "churnProb": 0.211,
+    "tier": "Watch",
+    "signals": {
+      "pacingDelta": -7,
+      "spendTrendMoM": -7,
+      "campaignCountDelta": -10,
+      "roasDelta": -1,
+      "daysSinceOptimization": 21,
+      "daysSinceContact": 19,
+      "openTickets": 1
+    },
+    "prevSignals": {
+      "pacingDelta": -1,
+      "spendTrendMoM": -3,
+      "campaignCountDelta": -4,
+      "roasDelta": -3,
+      "daysSinceOptimization": 14,
+      "daysSinceContact": 12,
+      "openTickets": 3
+    },
+    "history": [
+      {
+        "spend": 269421,
+        "camp": 58,
+        "roas": 3.91
+      },
+      {
+        "spend": 269561,
+        "camp": 59,
+        "roas": 4.02
+      },
+      {
+        "spend": 266330,
+        "camp": 57,
+        "roas": 3.99
+      },
+      {
+        "spend": 267300,
+        "camp": 58,
+        "roas": 3.89
+      },
+      {
+        "spend": 267609,
+        "camp": 59,
+        "roas": 4.03
+      },
+      {
+        "spend": 262853,
+        "camp": 59,
+        "roas": 3.94
+      },
+      {
+        "spend": 265170,
+        "camp": 57,
+        "roas": 4.02
+      },
+      {
+        "spend": 264712,
+        "camp": 58,
+        "roas": 3.88
+      },
+      {
+        "spend": 258539,
+        "camp": 57,
+        "roas": 3.91
+      },
+      {
+        "spend": 255609,
+        "camp": 56,
+        "roas": 3.87
+      },
+      {
+        "spend": 258235,
+        "camp": 56,
+        "roas": 3.79
+      },
+      {
+        "spend": 250923,
+        "camp": 55,
+        "roas": 3.86
+      },
+      {
+        "spend": 243616,
+        "camp": 51,
+        "roas": 3.78
+      },
+      {
+        "spend": 241085,
+        "camp": 51,
+        "roas": 3.83
+      },
+      {
+        "spend": 229762,
+        "camp": 51,
+        "roas": 3.77
+      },
+      {
+        "spend": 235310,
+        "camp": 49,
+        "roas": 3.82
+      }
+    ],
+    "products": [
+      {
+        "name": "DraftKings",
+        "sharePct": 49,
+        "spendMo": 518257,
+        "momPct": -13,
+        "roas": 3.69,
+        "roasDeltaPct": -6,
+        "status": "Falling"
+      },
+      {
+        "name": "Coin Master",
+        "sharePct": 33,
+        "spendMo": 347024,
+        "momPct": 1,
+        "roas": 3.95,
+        "roasDeltaPct": 0,
+        "status": "Steady"
+      },
+      {
+        "name": "Candy Crush",
+        "sharePct": 18,
+        "spendMo": 194719,
+        "momPct": -13,
+        "roas": 3.69,
+        "roasDeltaPct": -6,
+        "status": "Falling"
+      }
+    ]
+  },
+  {
+    "id": "L0002",
+    "name": "Aspen Labs",
+    "vertical": "Beauty",
+    "region": "US-Central",
+    "owner": "Natalia Reyes",
+    "advertisers": 11,
+    "totalSpend": 850000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 37,
+    "prevScore": 22,
+    "churnProb": 0.273,
+    "tier": "Watch",
+    "signals": {
+      "pacingDelta": -7,
+      "spendTrendMoM": -8,
+      "campaignCountDelta": -11,
+      "roasDelta": -5,
+      "daysSinceOptimization": 16,
+      "daysSinceContact": 20,
+      "openTickets": 0
+    },
+    "prevSignals": {
+      "pacingDelta": -5,
+      "spendTrendMoM": -5,
+      "campaignCountDelta": -5,
+      "roasDelta": -2,
+      "daysSinceOptimization": 9,
+      "daysSinceContact": 13,
+      "openTickets": 0
+    },
+    "history": [
+      {
+        "spend": 216665,
+        "camp": 48,
+        "roas": 3.23
+      },
+      {
+        "spend": 212541,
+        "camp": 49,
+        "roas": 3.23
+      },
+      {
+        "spend": 213290,
+        "camp": 49,
+        "roas": 3.19
+      },
+      {
+        "spend": 216733,
+        "camp": 50,
+        "roas": 3.22
+      },
+      {
+        "spend": 217478,
+        "camp": 49,
+        "roas": 3.31
+      },
+      {
+        "spend": 213633,
+        "camp": 50,
+        "roas": 3.24
+      },
+      {
+        "spend": 215233,
+        "camp": 48,
+        "roas": 3.28
+      },
+      {
+        "spend": 210998,
+        "camp": 49,
+        "roas": 3.15
+      },
+      {
+        "spend": 205777,
+        "camp": 48,
+        "roas": 3.15
+      },
+      {
+        "spend": 208059,
+        "camp": 48,
+        "roas": 3.23
+      },
+      {
+        "spend": 200642,
+        "camp": 47,
+        "roas": 3.11
+      },
+      {
+        "spend": 200378,
+        "camp": 44,
+        "roas": 3.19
+      },
+      {
+        "spend": 192652,
+        "camp": 43,
+        "roas": 3.05
+      },
+      {
+        "spend": 191549,
+        "camp": 42,
+        "roas": 3.06
+      },
+      {
+        "spend": 184169,
+        "camp": 42,
+        "roas": 2.98
+      },
+      {
+        "spend": 185178,
+        "camp": 40,
+        "roas": 2.95
+      }
+    ],
+    "products": [
+      {
+        "name": "CeraVe Moisturizer",
+        "sharePct": 20,
+        "spendMo": 168813,
+        "momPct": 7,
+        "roas": 3.34,
+        "roasDeltaPct": 3,
+        "status": "Growing"
+      },
+      {
+        "name": "Dior Sauvage",
+        "sharePct": 31,
+        "spendMo": 267090,
+        "momPct": 5,
+        "roas": 3.31,
+        "roasDeltaPct": 2,
+        "status": "Steady"
+      },
+      {
+        "name": "Olaplex No.3",
+        "sharePct": 32,
+        "spendMo": 274989,
+        "momPct": 13,
+        "roas": 3.44,
+        "roasDeltaPct": 7,
+        "status": "Growing"
+      },
+      {
+        "name": "Fenty Gloss Bomb",
+        "sharePct": 16,
+        "spendMo": 139108,
+        "momPct": -15,
+        "roas": 2.99,
+        "roasDeltaPct": -7,
+        "status": "Falling"
+      }
+    ]
+  },
+  {
+    "id": "L0012",
+    "name": "Redpine Partners",
+    "vertical": "CPG",
+    "region": "US-Central",
+    "owner": "Priya Anand",
+    "advertisers": 12,
+    "totalSpend": 330000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 33,
+    "prevScore": 21,
+    "churnProb": 0.194,
+    "tier": "Watch",
+    "signals": {
+      "pacingDelta": -8,
+      "spendTrendMoM": 0,
+      "campaignCountDelta": -1,
+      "roasDelta": -2,
+      "daysSinceOptimization": 12,
+      "daysSinceContact": 24,
+      "openTickets": 0
+    },
+    "prevSignals": {
+      "pacingDelta": 0,
+      "spendTrendMoM": 0,
+      "campaignCountDelta": 0,
+      "roasDelta": -2,
+      "daysSinceOptimization": 5,
+      "daysSinceContact": 17,
+      "openTickets": 0
+    },
+    "history": [
+      {
+        "spend": 81124,
+        "camp": 51,
+        "roas": 2.96
+      },
+      {
+        "spend": 82272,
+        "camp": 52,
+        "roas": 3.02
+      },
+      {
+        "spend": 82287,
+        "camp": 51,
+        "roas": 2.94
+      },
+      {
+        "spend": 82716,
+        "camp": 52,
+        "roas": 2.88
+      },
+      {
+        "spend": 83017,
+        "camp": 52,
+        "roas": 2.89
+      },
+      {
+        "spend": 83858,
+        "camp": 51,
+        "roas": 2.91
+      },
+      {
+        "spend": 83565,
+        "camp": 51,
+        "roas": 2.98
+      },
+      {
+        "spend": 82946,
+        "camp": 52,
+        "roas": 2.97
+      },
+      {
+        "spend": 82338,
+        "camp": 53,
+        "roas": 2.87
+      },
+      {
+        "spend": 81609,
+        "camp": 52,
+        "roas": 2.93
+      },
+      {
+        "spend": 85179,
+        "camp": 51,
+        "roas": 2.86
+      },
+      {
+        "spend": 84281,
+        "camp": 50,
+        "roas": 2.85
+      },
+      {
+        "spend": 84086,
+        "camp": 51,
+        "roas": 2.86
+      },
+      {
+        "spend": 82580,
+        "camp": 52,
+        "roas": 2.82
+      },
+      {
+        "spend": 83063,
+        "camp": 50,
+        "roas": 2.78
+      },
+      {
+        "spend": 84690,
+        "camp": 50,
+        "roas": 2.78
+      }
+    ],
+    "products": [
+      {
+        "name": "Tide Pods",
+        "sharePct": 13,
+        "spendMo": 43457,
+        "momPct": 11,
+        "roas": 3.11,
+        "roasDeltaPct": 5,
+        "status": "Growing"
+      },
+      {
+        "name": "Coca-Cola Zero",
+        "sharePct": 33,
+        "spendMo": 110012,
+        "momPct": -10,
+        "roas": 2.8,
+        "roasDeltaPct": -5,
+        "status": "Steady"
+      },
+      {
+        "name": "Doritos Nacho",
+        "sharePct": 20,
+        "spendMo": 67339,
+        "momPct": -7,
+        "roas": 2.86,
+        "roasDeltaPct": -3,
+        "status": "Steady"
+      },
+      {
+        "name": "Dove Body Wash",
+        "sharePct": 33,
+        "spendMo": 109192,
+        "momPct": 9,
+        "roas": 3.09,
+        "roasDeltaPct": 5,
+        "status": "Growing"
+      }
+    ]
+  },
+  {
+    "id": "L0021",
+    "name": "Vantage Studios",
+    "vertical": "Finance",
+    "region": "US-East",
+    "owner": "Sofia Lindqvist",
+    "advertisers": 7,
+    "totalSpend": 1250000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 32,
+    "prevScore": 19,
+    "churnProb": 0.181,
+    "tier": "Watch",
+    "signals": {
+      "pacingDelta": -16,
+      "spendTrendMoM": -11,
+      "campaignCountDelta": -7,
+      "roasDelta": -1,
+      "daysSinceOptimization": 13,
+      "daysSinceContact": 17,
+      "openTickets": 1
+    },
+    "prevSignals": {
+      "pacingDelta": -7,
+      "spendTrendMoM": -4,
+      "campaignCountDelta": -3,
+      "roasDelta": -3,
+      "daysSinceOptimization": 6,
+      "daysSinceContact": 10,
+      "openTickets": 2
+    },
+    "history": [
+      {
+        "spend": 316154,
+        "camp": 37,
+        "roas": 3.6
+      },
+      {
+        "spend": 313535,
+        "camp": 37,
+        "roas": 3.51
+      },
+      {
+        "spend": 309512,
+        "camp": 37,
+        "roas": 3.59
+      },
+      {
+        "spend": 314289,
+        "camp": 37,
+        "roas": 3.59
+      },
+      {
+        "spend": 312808,
+        "camp": 37,
+        "roas": 3.64
+      },
+      {
+        "spend": 312412,
+        "camp": 37,
+        "roas": 3.57
+      },
+      {
+        "spend": 310861,
+        "camp": 37,
+        "roas": 3.63
+      },
+      {
+        "spend": 314707,
+        "camp": 38,
+        "roas": 3.56
+      },
+      {
+        "spend": 315262,
+        "camp": 37,
+        "roas": 3.58
+      },
+      {
+        "spend": 305015,
+        "camp": 36,
+        "roas": 3.48
+      },
+      {
+        "spend": 291020,
+        "camp": 36,
+        "roas": 3.43
+      },
+      {
+        "spend": 290220,
+        "camp": 35,
+        "roas": 3.49
+      },
+      {
+        "spend": 279911,
+        "camp": 35,
+        "roas": 3.45
+      },
+      {
+        "spend": 272139,
+        "camp": 34,
+        "roas": 3.5
+      },
+      {
+        "spend": 258656,
+        "camp": 33,
+        "roas": 3.42
+      },
+      {
+        "spend": 255502,
+        "camp": 32,
+        "roas": 3.42
+      }
+    ],
+    "products": [
+      {
+        "name": "SoFi Loans",
+        "sharePct": 39,
+        "spendMo": 483379,
+        "momPct": 3,
+        "roas": 3.62,
+        "roasDeltaPct": 2,
+        "status": "Steady"
+      },
+      {
+        "name": "Robinhood",
+        "sharePct": 39,
+        "spendMo": 492531,
+        "momPct": -32,
+        "roas": 2.99,
+        "roasDeltaPct": -16,
+        "status": "Falling"
+      },
+      {
+        "name": "Chase Sapphire",
+        "sharePct": 22,
+        "spendMo": 274089,
+        "momPct": -13,
+        "roas": 3.34,
+        "roasDeltaPct": -6,
+        "status": "Falling"
+      }
+    ]
+  },
+  {
+    "id": "L0008",
+    "name": "Kestrel Collective",
+    "vertical": "Retail",
+    "region": "US-Central",
+    "owner": "Diego Marin",
+    "advertisers": 15,
+    "totalSpend": 1140000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 31,
+    "prevScore": 20,
+    "churnProb": 0.188,
+    "tier": "Watch",
+    "signals": {
+      "pacingDelta": -14,
+      "spendTrendMoM": -8,
+      "campaignCountDelta": -10,
+      "roasDelta": -8,
+      "daysSinceOptimization": 18,
+      "daysSinceContact": 14,
+      "openTickets": 0
+    },
+    "prevSignals": {
+      "pacingDelta": -4,
+      "spendTrendMoM": -3,
+      "campaignCountDelta": -6,
+      "roasDelta": -3,
+      "daysSinceOptimization": 11,
+      "daysSinceContact": 7,
+      "openTickets": 3
+    },
+    "history": [
+      {
+        "spend": 289788,
+        "camp": 61,
+        "roas": 4.24
+      },
+      {
+        "spend": 280809,
+        "camp": 62,
+        "roas": 4.38
+      },
+      {
+        "spend": 291899,
+        "camp": 61,
+        "roas": 4.35
+      },
+      {
+        "spend": 289281,
+        "camp": 60,
+        "roas": 4.21
+      },
+      {
+        "spend": 283759,
+        "camp": 60,
+        "roas": 4.35
+      },
+      {
+        "spend": 278992,
+        "camp": 60,
+        "roas": 4.22
+      },
+      {
+        "spend": 291572,
+        "camp": 62,
+        "roas": 4.26
+      },
+      {
+        "spend": 279552,
+        "camp": 62,
+        "roas": 4.29
+      },
+      {
+        "spend": 275561,
+        "camp": 59,
+        "roas": 4.35
+      },
+      {
+        "spend": 282523,
+        "camp": 59,
+        "roas": 4.23
+      },
+      {
+        "spend": 272031,
+        "camp": 56,
+        "roas": 4.02
+      },
+      {
+        "spend": 266902,
+        "camp": 55,
+        "roas": 4.07
+      },
+      {
+        "spend": 259363,
+        "camp": 53,
+        "roas": 3.99
+      },
+      {
+        "spend": 259828,
+        "camp": 53,
+        "roas": 3.8
+      },
+      {
+        "spend": 249851,
+        "camp": 50,
+        "roas": 3.73
+      },
+      {
+        "spend": 245555,
+        "camp": 51,
+        "roas": 3.8
+      }
+    ],
+    "products": [
+      {
+        "name": "Nike Air Force 1",
+        "sharePct": 26,
+        "spendMo": 299656,
+        "momPct": -5,
+        "roas": 4.21,
+        "roasDeltaPct": -2,
+        "status": "Steady"
+      },
+      {
+        "name": "Dyson V15",
+        "sharePct": 25,
+        "spendMo": 289153,
+        "momPct": 5,
+        "roas": 4.41,
+        "roasDeltaPct": 2,
+        "status": "Steady"
+      },
+      {
+        "name": "Ray-Ban Aviator",
+        "sharePct": 22,
+        "spendMo": 247640,
+        "momPct": 6,
+        "roas": 4.44,
+        "roasDeltaPct": 3,
+        "status": "Steady"
+      },
+      {
+        "name": "Lululemon Align",
+        "sharePct": 27,
+        "spendMo": 303552,
+        "momPct": 11,
+        "roas": 4.54,
+        "roasDeltaPct": 5,
+        "status": "Growing"
+      }
+    ]
+  },
+  {
+    "id": "L0005",
+    "name": "Lantern Labs",
+    "vertical": "CPG",
+    "region": "US-West",
+    "owner": "Priya Anand",
+    "advertisers": 21,
+    "totalSpend": 1790000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 28,
+    "prevScore": 18,
+    "churnProb": 0.113,
+    "tier": "Healthy",
+    "signals": {
+      "pacingDelta": -10,
+      "spendTrendMoM": -11,
+      "campaignCountDelta": -5,
+      "roasDelta": -7,
+      "daysSinceOptimization": 27,
+      "daysSinceContact": 14,
+      "openTickets": 0
+    },
+    "prevSignals": {
+      "pacingDelta": -4,
+      "spendTrendMoM": -5,
+      "campaignCountDelta": -3,
+      "roasDelta": -4,
+      "daysSinceOptimization": 20,
+      "daysSinceContact": 7,
+      "openTickets": 2
+    },
+    "history": [
+      {
+        "spend": 449075,
+        "camp": 80,
+        "roas": 2.24
+      },
+      {
+        "spend": 450153,
+        "camp": 80,
+        "roas": 2.33
+      },
+      {
+        "spend": 446881,
+        "camp": 78,
+        "roas": 2.25
+      },
+      {
+        "spend": 445086,
+        "camp": 80,
+        "roas": 2.27
+      },
+      {
+        "spend": 443890,
+        "camp": 78,
+        "roas": 2.32
+      },
+      {
+        "spend": 457163,
+        "camp": 79,
+        "roas": 2.23
+      },
+      {
+        "spend": 437141,
+        "camp": 80,
+        "roas": 2.29
+      },
+      {
+        "spend": 437930,
+        "camp": 80,
+        "roas": 2.25
+      },
+      {
+        "spend": 438287,
+        "camp": 79,
+        "roas": 2.25
+      },
+      {
+        "spend": 427230,
+        "camp": 78,
+        "roas": 2.17
+      },
+      {
+        "spend": 420002,
+        "camp": 77,
+        "roas": 2.15
+      },
+      {
+        "spend": 408620,
+        "camp": 75,
+        "roas": 2.12
+      },
+      {
+        "spend": 389375,
+        "camp": 76,
+        "roas": 2.07
+      },
+      {
+        "spend": 392800,
+        "camp": 73,
+        "roas": 2.05
+      },
+      {
+        "spend": 364514,
+        "camp": 73,
+        "roas": 2.04
+      },
+      {
+        "spend": 358482,
+        "camp": 72,
+        "roas": 1.93
+      }
+    ],
+    "products": [
+      {
+        "name": "Coca-Cola Zero",
+        "sharePct": 28,
+        "spendMo": 505197,
+        "momPct": 3,
+        "roas": 2.32,
+        "roasDeltaPct": 1,
+        "status": "Steady"
+      },
+      {
+        "name": "Dove Body Wash",
+        "sharePct": 22,
+        "spendMo": 390733,
+        "momPct": 3,
+        "roas": 2.32,
+        "roasDeltaPct": 1,
+        "status": "Steady"
+      },
+      {
+        "name": "Tide Pods",
+        "sharePct": 28,
+        "spendMo": 507427,
+        "momPct": -40,
+        "roas": 1.83,
+        "roasDeltaPct": -20,
+        "status": "Falling"
+      },
+      {
+        "name": "Doritos Nacho",
+        "sharePct": 22,
+        "spendMo": 386643,
+        "momPct": -7,
+        "roas": 2.21,
+        "roasDeltaPct": -3,
+        "status": "Steady"
+      }
+    ]
+  },
+  {
+    "id": "L0006",
+    "name": "Maplewood Labs",
+    "vertical": "Finance",
+    "region": "US-Central",
+    "owner": "Marcus Cole",
+    "advertisers": 10,
+    "totalSpend": 2340000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 27,
+    "prevScore": 12,
+    "churnProb": 0.16,
+    "tier": "Healthy",
+    "signals": {
+      "pacingDelta": -2,
+      "spendTrendMoM": -1,
+      "campaignCountDelta": -11,
+      "roasDelta": -6,
+      "daysSinceOptimization": 17,
+      "daysSinceContact": 12,
+      "openTickets": 0
+    },
+    "prevSignals": {
+      "pacingDelta": 0,
+      "spendTrendMoM": 1,
+      "campaignCountDelta": -4,
+      "roasDelta": -4,
+      "daysSinceOptimization": 10,
+      "daysSinceContact": 5,
+      "openTickets": 1
+    },
+    "history": [
+      {
+        "spend": 592057,
+        "camp": 45,
+        "roas": 2.72
+      },
+      {
+        "spend": 597186,
+        "camp": 46,
+        "roas": 2.74
+      },
+      {
+        "spend": 592264,
+        "camp": 46,
+        "roas": 2.68
+      },
+      {
+        "spend": 584670,
+        "camp": 46,
+        "roas": 2.71
+      },
+      {
+        "spend": 581170,
+        "camp": 46,
+        "roas": 2.71
+      },
+      {
+        "spend": 577822,
+        "camp": 45,
+        "roas": 2.73
+      },
+      {
+        "spend": 582637,
+        "camp": 46,
+        "roas": 2.73
+      },
+      {
+        "spend": 589477,
+        "camp": 46,
+        "roas": 2.69
+      },
+      {
+        "spend": 596219,
+        "camp": 45,
+        "roas": 2.69
+      },
+      {
+        "spend": 581330,
+        "camp": 45,
+        "roas": 2.61
+      },
+      {
+        "spend": 589820,
+        "camp": 44,
+        "roas": 2.62
+      },
+      {
+        "spend": 598613,
+        "camp": 42,
+        "roas": 2.53
+      },
+      {
+        "spend": 579191,
+        "camp": 40,
+        "roas": 2.55
+      },
+      {
+        "spend": 598947,
+        "camp": 40,
+        "roas": 2.4
+      },
+      {
+        "spend": 577820,
+        "camp": 39,
+        "roas": 2.48
+      },
+      {
+        "spend": 595609,
+        "camp": 37,
+        "roas": 2.44
+      }
+    ],
+    "products": [
+      {
+        "name": "Robinhood",
+        "sharePct": 15,
+        "spendMo": 353006,
+        "momPct": -16,
+        "roas": 2.47,
+        "roasDeltaPct": -8,
+        "status": "Falling"
+      },
+      {
+        "name": "SoFi Loans",
+        "sharePct": 23,
+        "spendMo": 536641,
+        "momPct": -5,
+        "roas": 2.62,
+        "roasDeltaPct": -2,
+        "status": "Steady"
+      },
+      {
+        "name": "Chase Sapphire",
+        "sharePct": 35,
+        "spendMo": 812544,
+        "momPct": -16,
+        "roas": 2.47,
+        "roasDeltaPct": -8,
+        "status": "Falling"
+      },
+      {
+        "name": "Lemonade",
+        "sharePct": 27,
+        "spendMo": 637810,
+        "momPct": -14,
+        "roas": 2.5,
+        "roasDeltaPct": -7,
+        "status": "Falling"
+      }
+    ]
+  },
+  {
+    "id": "L0009",
+    "name": "Cobalt Digital",
+    "vertical": "Retail",
+    "region": "US-Central",
+    "owner": "Natalia Reyes",
+    "advertisers": 12,
+    "totalSpend": 1710000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 26,
+    "prevScore": 17,
+    "churnProb": 0.126,
+    "tier": "Healthy",
+    "signals": {
+      "pacingDelta": -9,
+      "spendTrendMoM": -4,
+      "campaignCountDelta": -3,
+      "roasDelta": -7,
+      "daysSinceOptimization": 11,
+      "daysSinceContact": 16,
+      "openTickets": 1
+    },
+    "prevSignals": {
+      "pacingDelta": -4,
+      "spendTrendMoM": -3,
+      "campaignCountDelta": -1,
+      "roasDelta": 0,
+      "daysSinceOptimization": 4,
+      "daysSinceContact": 9,
+      "openTickets": 3
+    },
+    "history": [
+      {
+        "spend": 418755,
+        "camp": 51,
+        "roas": 2.52
+      },
+      {
+        "spend": 419063,
+        "camp": 53,
+        "roas": 2.5
+      },
+      {
+        "spend": 419829,
+        "camp": 52,
+        "roas": 2.43
+      },
+      {
+        "spend": 418248,
+        "camp": 51,
+        "roas": 2.5
+      },
+      {
+        "spend": 432741,
+        "camp": 51,
+        "roas": 2.42
+      },
+      {
+        "spend": 429927,
+        "camp": 53,
+        "roas": 2.49
+      },
+      {
+        "spend": 428689,
+        "camp": 52,
+        "roas": 2.46
+      },
+      {
+        "spend": 428817,
+        "camp": 53,
+        "roas": 2.4
+      },
+      {
+        "spend": 424575,
+        "camp": 53,
+        "roas": 2.46
+      },
+      {
+        "spend": 422388,
+        "camp": 52,
+        "roas": 2.48
+      },
+      {
+        "spend": 403313,
+        "camp": 51,
+        "roas": 2.42
+      },
+      {
+        "spend": 410586,
+        "camp": 51,
+        "roas": 2.4
+      },
+      {
+        "spend": 412513,
+        "camp": 50,
+        "roas": 2.32
+      },
+      {
+        "spend": 393671,
+        "camp": 51,
+        "roas": 2.26
+      },
+      {
+        "spend": 394371,
+        "camp": 50,
+        "roas": 2.22
+      },
+      {
+        "spend": 394082,
+        "camp": 50,
+        "roas": 2.27
+      }
+    ],
+    "products": [
+      {
+        "name": "Ray-Ban Aviator",
+        "sharePct": 34,
+        "spendMo": 580546,
+        "momPct": -15,
+        "roas": 2.27,
+        "roasDeltaPct": -8,
+        "status": "Falling"
+      },
+      {
+        "name": "Dyson V15",
+        "sharePct": 26,
+        "spendMo": 443636,
+        "momPct": 0,
+        "roas": 2.46,
+        "roasDeltaPct": 0,
+        "status": "Steady"
+      },
+      {
+        "name": "Nike Air Force 1",
+        "sharePct": 40,
+        "spendMo": 685819,
+        "momPct": 4,
+        "roas": 2.52,
+        "roasDeltaPct": 2,
+        "status": "Steady"
+      }
+    ]
+  },
+  {
+    "id": "L0019",
+    "name": "Verde Digital",
+    "vertical": "Gaming/RMG",
+    "region": "US-East",
+    "owner": "Natalia Reyes",
+    "advertisers": 5,
+    "totalSpend": 1670000,
+    "seasonal": false,
+    "seasonalDip": 0,
+    "seasonalSpendDip": 0,
+    "score": 24,
+    "prevScore": 11,
+    "churnProb": 0.113,
+    "tier": "Healthy",
+    "signals": {
+      "pacingDelta": -7,
+      "spendTrendMoM": -4,
+      "campaignCountDelta": -5,
+      "roasDelta": -6,
+      "daysSinceOptimization": 13,
+      "daysSinceContact": 13,
+      "openTickets": 1
+    },
+    "prevSignals": {
+      "pacingDelta": -3,
+      "spendTrendMoM": -2,
+      "campaignCountDelta": -2,
+      "roasDelta": -4,
+      "daysSinceOptimization": 6,
+      "daysSinceContact": 6,
+      "openTickets": 1
+    },
+    "history": [
+      {
+        "spend": 407165,
+        "camp": 31,
+        "roas": 4.13
+      },
+      {
+        "spend": 424119,
+        "camp": 30,
+        "roas": 4.18
+      },
+      {
+        "spend": 422400,
+        "camp": 31,
+        "roas": 4.12
+      },
+      {
+        "spend": 409841,
+        "camp": 31,
+        "roas": 4.05
+      },
+      {
+        "spend": 415605,
+        "camp": 30,
+        "roas": 4.17
+      },
+      {
+        "spend": 422182,
+        "camp": 31,
+        "roas": 4.05
+      },
+      {
+        "spend": 410510,
+        "camp": 30,
+        "roas": 4.13
+      },
+      {
+        "spend": 414890,
+        "camp": 32,
+        "roas": 4.18
+      },
+      {
+        "spend": 408261,
+        "camp": 30,
+        "roas": 4.04
+      },
+      {
+        "spend": 414448,
+        "camp": 31,
+        "roas": 4.08
+      },
+      {
+        "spend": 404231,
+        "camp": 30,
+        "roas": 3.93
+      },
+      {
+        "spend": 402487,
+        "camp": 29,
+        "roas": 3.87
+      },
+      {
+        "spend": 402252,
+        "camp": 30,
+        "roas": 3.85
+      },
+      {
+        "spend": 390925,
+        "camp": 29,
+        "roas": 3.82
+      },
+      {
+        "spend": 390325,
+        "camp": 28,
+        "roas": 3.75
+      },
+      {
+        "spend": 374450,
+        "camp": 27,
+        "roas": 3.58
+      }
+    ],
+    "products": [
+      {
+        "name": "Candy Crush",
+        "sharePct": 40,
+        "spendMo": 665892,
+        "momPct": 9,
+        "roas": 4.27,
+        "roasDeltaPct": 4,
+        "status": "Growing"
+      },
+      {
+        "name": "DraftKings",
+        "sharePct": 21,
+        "spendMo": 342408,
+        "momPct": -13,
+        "roas": 3.82,
+        "roasDeltaPct": -7,
+        "status": "Falling"
+      },
+      {
+        "name": "Clash of Clans",
+        "sharePct": 40,
+        "spendMo": 661700,
+        "momPct": -7,
+        "roas": 3.95,
+        "roasDeltaPct": -3,
+        "status": "Steady"
+      }
+    ]
+  }
+]
